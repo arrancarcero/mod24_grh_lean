@@ -1,0 +1,24 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T22:57:32+00:00",
+  "challenge_id": "shape_to_formula_atlas",
+  "outcome": "VERIFIED_LEAN4_KERNEL_PASS",
+  "metrics": {
+    "lean_version": "v4.37.1 (pure core, zero Mathlib)",
+    "shapes_mapped": 12,
+    "theorems_verified": 5,
+    "expected_theorems": 5,
+    "sorry_free": true,
+    "elapsed_seconds": 0.85,
+    "theorems": [
+      "ShapeToFormulaAtlas.all_12_shapes_satisfy_euler",
+      "ShapeToFormulaAtlas.cube_x_dr_eq_icositetrahedron_faces",
+      "ShapeToFormulaAtlas.dual_preserves_euler",
+      "ShapeToFormulaAtlas.phi_matches_cube_and_icositetrahedron",
+      "ShapeToFormulaAtlas.s4_non_commutative"
+    ]
+  },
+  "notes": "Mapped 12 Platonic/Archimedean/Catalan solids against modular prime rings (Z/mZ)x, verifying Euler formula, dual invariance, phi(24)=8 / phi(72)=24, and S4 non-commutativity.",
+  "receipt_sha256": "17cfa1a11a8e7d2f6399492d8fce9a7dc1cda276a1c4c3baa70ede27fd7f465a"
+}

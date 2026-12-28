@@ -1,0 +1,374 @@
+{
+  "lean_passed": true,
+  "lean_elapsed_seconds": 0.85,
+  "theorems": {
+    "ShapeToFormulaAtlas.dual_preserves_euler": [
+      "propext"
+    ],
+    "ShapeToFormulaAtlas.s4_non_commutative": [
+      "propext"
+    ],
+    "ShapeToFormulaAtlas.all_12_shapes_satisfy_euler": [],
+    "ShapeToFormulaAtlas.phi_matches_cube_and_icositetrahedron": [],
+    "ShapeToFormulaAtlas.cube_x_dr_eq_icositetrahedron_faces": []
+  },
+  "shapes": [
+    {
+      "name": "Tetrahedron",
+      "family": "Platonic",
+      "V": 4,
+      "E": 6,
+      "F": 4,
+      "euler_V_minus_E_plus_F": 2,
+      "euler_ok": true,
+      "rot_order": 12,
+      "rot_group_abelian": false,
+      "dual": "Tetrahedron (self-dual)",
+      "mod_rings_matching_F_eq_phi_m": [
+        8,
+        10,
+        12
+      ],
+      "mod_rings_matching_V_eq_phi_m": [
+        8,
+        10,
+        12
+      ],
+      "mod_rings_matching_rot_eq_phi_m": [
+        36
+      ],
+      "tier_note": "Count match (Tier B) only: (Z/mZ)x is abelian while 3D rotation group is non-abelian.",
+      "notes": "Pythagorean 4-gate half-cube"
+    },
+    {
+      "name": "Cube",
+      "family": "Platonic",
+      "V": 8,
+      "E": 12,
+      "F": 6,
+      "euler_V_minus_E_plus_F": 2,
+      "euler_ok": true,
+      "rot_order": 24,
+      "rot_group_abelian": false,
+      "dual": "Octahedron",
+      "mod_rings_matching_F_eq_phi_m": [
+        9,
+        18
+      ],
+      "mod_rings_matching_V_eq_phi_m": [
+        16,
+        20,
+        24,
+        30
+      ],
+      "mod_rings_matching_rot_eq_phi_m": [
+        72,
+        90
+      ],
+      "tier_note": "Count match (Tier B) only: (Z/mZ)x is abelian while 3D rotation group is non-abelian.",
+      "notes": "8 corners = mod-24 unit gates (Z/2Z)^3"
+    },
+    {
+      "name": "Octahedron",
+      "family": "Platonic",
+      "V": 6,
+      "E": 12,
+      "F": 8,
+      "euler_V_minus_E_plus_F": 2,
+      "euler_ok": true,
+      "rot_order": 24,
+      "rot_group_abelian": false,
+      "dual": "Cube",
+      "mod_rings_matching_F_eq_phi_m": [
+        16,
+        20,
+        24,
+        30
+      ],
+      "mod_rings_matching_V_eq_phi_m": [
+        9,
+        18
+      ],
+      "mod_rings_matching_rot_eq_phi_m": [
+        72,
+        90
+      ],
+      "tier_note": "Count match (Tier B) only: (Z/mZ)x is abelian while 3D rotation group is non-abelian.",
+      "notes": "8 faces = mod-24 unit gates"
+    },
+    {
+      "name": "Dodecahedron",
+      "family": "Platonic",
+      "V": 20,
+      "E": 30,
+      "F": 12,
+      "euler_V_minus_E_plus_F": 2,
+      "euler_ok": true,
+      "rot_order": 60,
+      "rot_group_abelian": false,
+      "dual": "Icosahedron",
+      "mod_rings_matching_F_eq_phi_m": [
+        36
+      ],
+      "mod_rings_matching_V_eq_phi_m": [],
+      "mod_rings_matching_rot_eq_phi_m": [],
+      "tier_note": "Count match (Tier B) only: (Z/mZ)x is abelian while 3D rotation group is non-abelian.",
+      "notes": "12 faces; |Aut+| = 60 (A5)"
+    },
+    {
+      "name": "Icosahedron",
+      "family": "Platonic",
+      "V": 12,
+      "E": 30,
+      "F": 20,
+      "euler_V_minus_E_plus_F": 2,
+      "euler_ok": true,
+      "rot_order": 60,
+      "rot_group_abelian": false,
+      "dual": "Dodecahedron",
+      "mod_rings_matching_F_eq_phi_m": [],
+      "mod_rings_matching_V_eq_phi_m": [
+        36
+      ],
+      "mod_rings_matching_rot_eq_phi_m": [],
+      "tier_note": "Count match (Tier B) only: (Z/mZ)x is abelian while 3D rotation group is non-abelian.",
+      "notes": "20 faces; |Aut+| = 60 (A5)"
+    },
+    {
+      "name": "Cuboctahedron",
+      "family": "Archimedean",
+      "V": 12,
+      "E": 24,
+      "F": 14,
+      "euler_V_minus_E_plus_F": 2,
+      "euler_ok": true,
+      "rot_order": 24,
+      "rot_group_abelian": false,
+      "dual": "Rhombic Dodecahedron",
+      "mod_rings_matching_F_eq_phi_m": [],
+      "mod_rings_matching_V_eq_phi_m": [
+        36
+      ],
+      "mod_rings_matching_rot_eq_phi_m": [
+        72,
+        90
+      ],
+      "tier_note": "Count match (Tier B) only: (Z/mZ)x is abelian while 3D rotation group is non-abelian.",
+      "notes": "24 edges; 12 vertices"
+    },
+    {
+      "name": "Rhombic Dodecahedron",
+      "family": "Catalan",
+      "V": 14,
+      "E": 24,
+      "F": 12,
+      "euler_V_minus_E_plus_F": 2,
+      "euler_ok": true,
+      "rot_order": 24,
+      "rot_group_abelian": false,
+      "dual": "Cuboctahedron",
+      "mod_rings_matching_F_eq_phi_m": [
+        36
+      ],
+      "mod_rings_matching_V_eq_phi_m": [],
+      "mod_rings_matching_rot_eq_phi_m": [
+        72,
+        90
+      ],
+      "tier_note": "Count match (Tier B) only: (Z/mZ)x is abelian while 3D rotation group is non-abelian.",
+      "notes": "12 rhombic faces; tiles 3D space"
+    },
+    {
+      "name": "Rhombicuboctahedron",
+      "family": "Archimedean",
+      "V": 24,
+      "E": 48,
+      "F": 26,
+      "euler_V_minus_E_plus_F": 2,
+      "euler_ok": true,
+      "rot_order": 24,
+      "rot_group_abelian": false,
+      "dual": "Deltoidal Icositetrahedron",
+      "mod_rings_matching_F_eq_phi_m": [],
+      "mod_rings_matching_V_eq_phi_m": [
+        72,
+        90
+      ],
+      "mod_rings_matching_rot_eq_phi_m": [
+        72,
+        90
+      ],
+      "tier_note": "Count match (Tier B) only: (Z/mZ)x is abelian while 3D rotation group is non-abelian.",
+      "notes": "24 vertices = phi(72)"
+    },
+    {
+      "name": "Deltoidal Icositetrahedron",
+      "family": "Catalan",
+      "V": 26,
+      "E": 48,
+      "F": 24,
+      "euler_V_minus_E_plus_F": 2,
+      "euler_ok": true,
+      "rot_order": 24,
+      "rot_group_abelian": false,
+      "dual": "Rhombicuboctahedron",
+      "mod_rings_matching_F_eq_phi_m": [
+        72,
+        90
+      ],
+      "mod_rings_matching_V_eq_phi_m": [],
+      "mod_rings_matching_rot_eq_phi_m": [
+        72,
+        90
+      ],
+      "tier_note": "Count match (Tier B) only: (Z/mZ)x is abelian while 3D rotation group is non-abelian.",
+      "notes": "24 kite faces = 8 cube corners x 3 DR lifts"
+    },
+    {
+      "name": "Pentagonal Icositetrahedron",
+      "family": "Catalan",
+      "V": 38,
+      "E": 60,
+      "F": 24,
+      "euler_V_minus_E_plus_F": 2,
+      "euler_ok": true,
+      "rot_order": 24,
+      "rot_group_abelian": false,
+      "dual": "Snub Cube",
+      "mod_rings_matching_F_eq_phi_m": [
+        72,
+        90
+      ],
+      "mod_rings_matching_V_eq_phi_m": [],
+      "mod_rings_matching_rot_eq_phi_m": [
+        72,
+        90
+      ],
+      "tier_note": "Count match (Tier B) only: (Z/mZ)x is abelian while 3D rotation group is non-abelian.",
+      "notes": "24 chiral pentagonal faces"
+    },
+    {
+      "name": "Deltoidal Hexecontahedron",
+      "family": "Catalan",
+      "V": 62,
+      "E": 120,
+      "F": 60,
+      "euler_V_minus_E_plus_F": 2,
+      "euler_ok": true,
+      "rot_order": 60,
+      "rot_group_abelian": false,
+      "dual": "Rhombicosidodecahedron",
+      "mod_rings_matching_F_eq_phi_m": [],
+      "mod_rings_matching_V_eq_phi_m": [],
+      "mod_rings_matching_rot_eq_phi_m": [],
+      "tier_note": "No phi(m) match in scanned moduli.",
+      "notes": "60 kite faces"
+    },
+    {
+      "name": "Pentagonal Hexecontahedron",
+      "family": "Catalan",
+      "V": 92,
+      "E": 150,
+      "F": 60,
+      "euler_V_minus_E_plus_F": 2,
+      "euler_ok": true,
+      "rot_order": 60,
+      "rot_group_abelian": false,
+      "dual": "Snub Dodecahedron",
+      "mod_rings_matching_F_eq_phi_m": [],
+      "mod_rings_matching_V_eq_phi_m": [],
+      "mod_rings_matching_rot_eq_phi_m": [],
+      "tier_note": "No phi(m) match in scanned moduli.",
+      "notes": "60 chiral pentagonal faces"
+    }
+  ],
+  "modular_groups": {
+    "8": {
+      "phi": 4,
+      "exponent": 2,
+      "abelian": true
+    },
+    "9": {
+      "phi": 6,
+      "exponent": 6,
+      "abelian": true
+    },
+    "10": {
+      "phi": 4,
+      "exponent": 4,
+      "abelian": true
+    },
+    "12": {
+      "phi": 4,
+      "exponent": 2,
+      "abelian": true
+    },
+    "16": {
+      "phi": 8,
+      "exponent": 4,
+      "abelian": true
+    },
+    "18": {
+      "phi": 6,
+      "exponent": 6,
+      "abelian": true
+    },
+    "20": {
+      "phi": 8,
+      "exponent": 4,
+      "abelian": true
+    },
+    "24": {
+      "phi": 8,
+      "exponent": 2,
+      "abelian": true
+    },
+    "30": {
+      "phi": 8,
+      "exponent": 4,
+      "abelian": true
+    },
+    "36": {
+      "phi": 12,
+      "exponent": 6,
+      "abelian": true
+    },
+    "40": {
+      "phi": 16,
+      "exponent": 4,
+      "abelian": true
+    },
+    "48": {
+      "phi": 16,
+      "exponent": 4,
+      "abelian": true
+    },
+    "60": {
+      "phi": 16,
+      "exponent": 4,
+      "abelian": true
+    },
+    "72": {
+      "phi": 24,
+      "exponent": 6,
+      "abelian": true
+    },
+    "90": {
+      "phi": 24,
+      "exponent": 12,
+      "abelian": true
+    },
+    "96": {
+      "phi": 32,
+      "exponent": 8,
+      "abelian": true
+    },
+    "120": {
+      "phi": 32,
+      "exponent": 4,
+      "abelian": true
+    }
+  },
+  "receipt_sha256": "17cfa1a11a8e7d2f6399492d8fce9a7dc1cda276a1c4c3baa70ede27fd7f465a",
+  "receipt_file": "docs/archive/ml/nimbus_receipts/shape_to_formula_atlas_17cfa1a11a8e.json"
+}
