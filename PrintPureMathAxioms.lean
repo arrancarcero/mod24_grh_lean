@@ -1,0 +1,10 @@
+import Mod24PureMath
+
+#print axioms Mod24PureMath.mod24_unit_is_square_iff_gate1
+#print axioms Mod24PureMath.prime_sq_mod24_eq_one
+#print axioms Mod24PureMath.mod24_gate1_iff_all_seven_split
+#print axioms Mod24PureMath.mod24_non_gate1_four_inert_three_split
+#print axioms Mod24PureMath.mod24_all_characters_zeros_on_line_unconditional
+#print axioms Mod24PureMath.chi12_primitive_LFunction_zeros_on_line_unconditional
+#print axioms Mod24PureMath.gate1_mod18480_implies_gate1_mod24
+#print axioms Mod24PureMath.unconditional_concrete_gate1_sqrt_primeError_bound

@@ -1,0 +1,12 @@
+import Mod24AndOddPerfect
+
+#print axioms Mod24AndOddPerfect.mod24_to_18480_totient_ratio
+#print axioms Mod24AndOddPerfect.gate1_mod24_iff_exists_sublane_18480
+#print axioms Mod24AndOddPerfect.lambdaClass_18480_le_24
+#print axioms Mod24AndOddPerfect.lambdaSum_18480_le_24
+#print axioms Mod24AndOddPerfect.mod24_chebyshev_square_handicap
+#print axioms Mod24AndOddPerfect.six_and_twenty_eight_are_perfect
+#print axioms Mod24AndOddPerfect.no_odd_prime_power_perfect
+#print axioms Mod24AndOddPerfect.sigma_prime_pow_div_by_three_of_mod3_eq_two
+#print axioms Mod24AndOddPerfect.odd_perfect_coprime3_mod24_two_gates
+#print axioms Mod24AndOddPerfect.touchard_theorem_from_euler_form

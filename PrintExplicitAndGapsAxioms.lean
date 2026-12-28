@@ -1,0 +1,14 @@
+import Mod24ExplicitAndGaps
+
+#print axioms Mod24ExplicitAndGaps.mod24_char_unit_val_eq_pm_one
+#print axioms Mod24ExplicitAndGaps.mod24_char_ext_generators
+#print axioms Mod24ExplicitAndGaps.mod24_char_complete
+#print axioms Mod24ExplicitAndGaps.mod24_nontrivial_LFunction_ne_zero_of_one_le_re
+#print axioms Mod24ExplicitAndGaps.prime_dvd_24_iff_dvd_12
+#print axioms Mod24ExplicitAndGaps.chi12_LFunction_eq_level12
+#print axioms Mod24ExplicitAndGaps.bChiPow_classification
+#print axioms Mod24ExplicitAndGaps.second_order_zero_acceleration
+#print axioms Mod24ExplicitAndGaps.central_diff_cancels_curvature
+#print axioms Mod24ExplicitAndGaps.c2_real_pos_iff
+#print axioms Mod24ExplicitAndGaps.variance_scaled_deficit_identity
+#print axioms Mod24ExplicitAndGaps.variance_exceeds_first_order_of_C3_gt_three_halves

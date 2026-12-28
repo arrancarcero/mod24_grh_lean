@@ -1,0 +1,14 @@
+﻿Upstream repository: https://github.com/lsernau/grh-lean.git
+Base commit (HEAD): 72fead102f663d5c7a407964a13dc0cf9d977207
+Diff summary: 522 files changed, 26135 insertions(+), 5064 deletions(-)
+Untracked files preserved in patches/new_files/:
+  - grh-compact/src/Mod24GRHCore.lean
+  - grh-compact/src/Mod24GRH.lean
+  - grh-compact/scripts/PrintMod24CoreAxioms.lean
+  - grh-compact/scripts/PrintMod24UnconditionalAxioms.lean
+
+How to reconstruct grh-lean/ locally:
+  git clone https://github.com/lsernau/grh-lean.git grh-lean
+  git -C grh-lean checkout 72fead102f663d5c7a407964a13dc0cf9d977207
+  git -C grh-lean apply ..\patches\grh-lean_v4371_port.patch
+  Copy-Item -Recurse -Force .\patches\new_files\* .\grh-lean\

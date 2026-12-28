@@ -1,0 +1,5 @@
+import Mod24GRH
+
+#print axioms Mod24GRH.mod24_nontrivial_LFunction_ne_zero_unconditional
+#print axioms Mod24GRH.mod24_nontrivial_LFunction_zeros_on_line_unconditional
+#print axioms Mod24GRH.mod24ProductL_zeros_on_line_unconditional

@@ -1,0 +1,28 @@
+# Lean build artifacts
+*.olean
+*.ilean
+*.trace
+*.export
+.lake/
+.build_v435/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# Temporary logs & wave scratch outputs
+*.log
+*_tmp.*
+compact_sweep_*
+grh_sweep_*
+prof_*.txt
+
+# Nested upstream checkout (tracked via patches/grh-lean_v4371_port.patch + patches/new_files/)
+grh-lean/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+title: "mod24_grh_lean: Lean 4.37.1 Port, Mod-24 Bridge, and Standalone Number-Theory Proofs"
+message: "If you use this repository or its Lean 4.37.1 porting scaffold, please cite it using the metadata below, and separately credit the upstream lsernau/grh-lean formalization."
+type: software
+authors:
+  - alias: "R_Umbrella-Skycero"
+    name: "R_Umbrella-Skycero"
+    website: "https://rpubs.com/R_Umbrella-Skycero"
+repository-code: "https://github.com/arrancarcero/mod24_grh_lean"
+url: "https://rpubs.com/R_Umbrella-Skycero"
+date-released: "2026-12-27"
+version: "0.1.0-pre"
+keywords:
+  - lean4
+  - mathlib
+  - formal-verification
+  - modular-arithmetic
+  - mod-24
+  - digital-roots
+  - grh
+abstract: >-
+  Windows verification scaffold and Lean 4.37.1 port for mod24_grh_lean
+  (reusing precompiled Mathlib v4.37.1 artifacts via LEAN_PATH), including
+  the Stage 2/3 Mod-24 analytic bridge and axiom audits (86/86 declarations
+  verified with standard axioms only and 0 sorry), a git patch preserving
+  modifications against upstream lsernau/grh-lean commit
+  72fead102f663d5c7a407964a13dc0cf9d977207, and three standalone
+  zero-dependency Lean 4.37.1 proofs: VedicSquare9x9.lean (13/13),
+  InvariantMidpointExtension.lean (20/20), and NegativeSpaceSieve24.lean (8/8).
+  Scope note: formal kernel checks certify only the exact encoded theorem
+  statements, not external scripts, exploratory plots, or physical/geometric analogies.
+references:
+  - type: software
+    title: "grh-lean"
+    authors:
+      - family-names: "Alpöge"
+        given-names: "Levent"
+    repository-code: "https://github.com/lsernau/grh-lean"
+    commit: "72fead102f663d5c7a407964a13dc0cf9d977207"
+    notes: "Upstream GRH formalization (header credit in src/Main.lean: 'The proof is Levent Alpöge's, with Claude')."
