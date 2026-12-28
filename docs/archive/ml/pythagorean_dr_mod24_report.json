@@ -1,0 +1,164 @@
+{
+  "lean_passed": true,
+  "lean_elapsed_seconds": 1.02,
+  "theorems": {
+    "PythagoreanDRMod24.pyth_three_dvd_leg_prod": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PythagoreanDRMod24.pyth_hyp_mod4_eq1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PythagoreanDRMod24.both_prime_family_pyth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PythagoreanDRMod24.pyth_hyp_mod24_four_gates": [],
+    "PythagoreanDRMod24.pyth_dr_triple_count_eq_36": []
+  },
+  "both_prime_count_n_lt_200": 17,
+  "both_prime_dr_c_distribution": {
+    "1": 6,
+    "4": 4,
+    "5": 1,
+    "7": 6
+  },
+  "both_prime_first_10": [
+    {
+      "n": 1,
+      "a": 3,
+      "b": 4,
+      "c": 5,
+      "dr_triple": [
+        3,
+        4,
+        5
+      ],
+      "c_mod24": 5,
+      "area_dr": 6
+    },
+    {
+      "n": 2,
+      "a": 5,
+      "b": 12,
+      "c": 13,
+      "dr_triple": [
+        5,
+        3,
+        4
+      ],
+      "c_mod24": 13,
+      "area_dr": 3
+    },
+    {
+      "n": 5,
+      "a": 11,
+      "b": 60,
+      "c": 61,
+      "dr_triple": [
+        2,
+        6,
+        7
+      ],
+      "c_mod24": 13,
+      "area_dr": 6
+    },
+    {
+      "n": 9,
+      "a": 19,
+      "b": 180,
+      "c": 181,
+      "dr_triple": [
+        1,
+        9,
+        1
+      ],
+      "c_mod24": 13,
+      "area_dr": 9
+    },
+    {
+      "n": 14,
+      "a": 29,
+      "b": 420,
+      "c": 421,
+      "dr_triple": [
+        2,
+        6,
+        7
+      ],
+      "c_mod24": 13,
+      "area_dr": 6
+    },
+    {
+      "n": 29,
+      "a": 59,
+      "b": 1740,
+      "c": 1741,
+      "dr_triple": [
+        5,
+        3,
+        4
+      ],
+      "c_mod24": 13,
+      "area_dr": 3
+    },
+    {
+      "n": 30,
+      "a": 61,
+      "b": 1860,
+      "c": 1861,
+      "dr_triple": [
+        7,
+        6,
+        7
+      ],
+      "c_mod24": 13,
+      "area_dr": 3
+    },
+    {
+      "n": 35,
+      "a": 71,
+      "b": 2520,
+      "c": 2521,
+      "dr_triple": [
+        8,
+        9,
+        1
+      ],
+      "c_mod24": 1,
+      "area_dr": 9
+    },
+    {
+      "n": 39,
+      "a": 79,
+      "b": 3120,
+      "c": 3121,
+      "dr_triple": [
+        7,
+        6,
+        7
+      ],
+      "c_mod24": 1,
+      "area_dr": 3
+    },
+    {
+      "n": 50,
+      "a": 101,
+      "b": 5100,
+      "c": 5101,
+      "dr_triple": [
+        2,
+        6,
+        7
+      ],
+      "c_mod24": 13,
+      "area_dr": 6
+    }
+  ],
+  "receipt_sha256": "605f3d65688bde89ff6cd3b3d77ca458599121f4c6d1bf552fcfe0092ab7af9c",
+  "receipt_file": "docs/archive/ml/nimbus_receipts/pythagorean_dr_mod24_laws_605f3d65688b.json"
+}

@@ -1,0 +1,28 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T22:36:45+00:00",
+  "challenge_id": "pythagorean_dr_mod24_laws",
+  "outcome": "VERIFIED_LEAN4_KERNEL_FAIL",
+  "metrics": {
+    "lean_version": "v4.37.1 (pure core, zero Mathlib)",
+    "theorems_verified": 5,
+    "expected_theorems": 5,
+    "sorry_free": false,
+    "allowed_axioms_only": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "elapsed_seconds": 0.96,
+    "theorems": [
+      "PythagoreanDRMod24.both_prime_family_pyth",
+      "PythagoreanDRMod24.pyth_dr_triple_count_eq_36",
+      "PythagoreanDRMod24.pyth_hyp_mod24_four_gates",
+      "PythagoreanDRMod24.pyth_hyp_mod4_eq1",
+      "PythagoreanDRMod24.pyth_three_dvd_leg_prod"
+    ]
+  },
+  "notes": "Formalized exact DR & mod-24 laws for primitive prime-hypotenuse Pythagorean triangles and the both-prime m=n+1 family.",
+  "receipt_sha256": "19392c8a006fe110e5617e0cd35b8f4961f39308032c537f658b7d7e2234e223"
+}
