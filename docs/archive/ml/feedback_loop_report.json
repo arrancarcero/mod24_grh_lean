@@ -1,0 +1,180 @@
+{
+  "generated_utc": "2026-12-28T21:30:07Z",
+  "lean_version": "v4.37.1",
+  "prior_global_rates": {
+    "by decide": 0.5,
+    "by omega": 0.5,
+    "by rw [Nat.mul_mod, h]": 0.6667,
+    "rfl": 0.25
+  },
+  "blind": {
+    "mode": "blind",
+    "goals_total": 8,
+    "goals_solved": 8,
+    "total_attempts": 26,
+    "total_ms": 17140.53,
+    "per_goal": [
+      {
+        "goal_id": "holdout:unit24_sq_7",
+        "bucket": "modular_mul_hyp",
+        "solved": true,
+        "attempts": 4,
+        "max_candidates": 4,
+        "elapsed_ms": 2596.43,
+        "winner": "by rw [Nat.mul_mod, h]"
+      },
+      {
+        "goal_id": "holdout:unit24_sq_11",
+        "bucket": "modular_mul_hyp",
+        "solved": true,
+        "attempts": 4,
+        "max_candidates": 4,
+        "elapsed_ms": 2617.59,
+        "winner": "by rw [Nat.mul_mod, h]"
+      },
+      {
+        "goal_id": "holdout:unit24_sq_17",
+        "bucket": "modular_mul_hyp",
+        "solved": true,
+        "attempts": 4,
+        "max_candidates": 4,
+        "elapsed_ms": 2585.57,
+        "winner": "by rw [Nat.mul_mod, h]"
+      },
+      {
+        "goal_id": "holdout:mod9_assoc",
+        "bucket": "linear_add",
+        "solved": true,
+        "attempts": 3,
+        "max_candidates": 4,
+        "elapsed_ms": 2082.34,
+        "winner": "by omega"
+      },
+      {
+        "goal_id": "holdout:mod24_mul_comm",
+        "bucket": "symbolic_mul",
+        "solved": true,
+        "attempts": 4,
+        "max_candidates": 4,
+        "elapsed_ms": 2670.13,
+        "winner": "by rw [Nat.mul_comm]"
+      },
+      {
+        "goal_id": "holdout:units24_card8",
+        "bucket": "finite_decidable",
+        "solved": true,
+        "attempts": 1,
+        "max_candidates": 3,
+        "elapsed_ms": 647.38,
+        "winner": "rfl"
+      },
+      {
+        "goal_id": "holdout:mod24_zero_of_dvd",
+        "bucket": "linear_add",
+        "solved": true,
+        "attempts": 3,
+        "max_candidates": 4,
+        "elapsed_ms": 1966.15,
+        "winner": "by rw [Nat.add_mod, h]"
+      },
+      {
+        "goal_id": "holdout:units24_xor_inv",
+        "bucket": "finite_decidable",
+        "solved": true,
+        "attempts": 3,
+        "max_candidates": 3,
+        "elapsed_ms": 1974.94,
+        "winner": "by decide"
+      }
+    ]
+  },
+  "reranked": {
+    "mode": "reranked",
+    "goals_total": 8,
+    "goals_solved": 8,
+    "total_attempts": 10,
+    "total_ms": 6598.89,
+    "per_goal": [
+      {
+        "goal_id": "holdout:unit24_sq_7",
+        "bucket": "modular_mul_hyp",
+        "solved": true,
+        "attempts": 1,
+        "max_candidates": 4,
+        "elapsed_ms": 657.4,
+        "winner": "by rw [Nat.mul_mod, h]"
+      },
+      {
+        "goal_id": "holdout:unit24_sq_11",
+        "bucket": "modular_mul_hyp",
+        "solved": true,
+        "attempts": 1,
+        "max_candidates": 4,
+        "elapsed_ms": 655.72,
+        "winner": "by rw [Nat.mul_mod, h]"
+      },
+      {
+        "goal_id": "holdout:unit24_sq_17",
+        "bucket": "modular_mul_hyp",
+        "solved": true,
+        "attempts": 1,
+        "max_candidates": 4,
+        "elapsed_ms": 662.61,
+        "winner": "by rw [Nat.mul_mod, h]"
+      },
+      {
+        "goal_id": "holdout:mod9_assoc",
+        "bucket": "linear_add",
+        "solved": true,
+        "attempts": 1,
+        "max_candidates": 4,
+        "elapsed_ms": 674.73,
+        "winner": "by omega"
+      },
+      {
+        "goal_id": "holdout:mod24_mul_comm",
+        "bucket": "symbolic_mul",
+        "solved": true,
+        "attempts": 3,
+        "max_candidates": 4,
+        "elapsed_ms": 1958.97,
+        "winner": "by rw [Nat.mul_comm]"
+      },
+      {
+        "goal_id": "holdout:units24_card8",
+        "bucket": "finite_decidable",
+        "solved": true,
+        "attempts": 1,
+        "max_candidates": 3,
+        "elapsed_ms": 659.18,
+        "winner": "by decide"
+      },
+      {
+        "goal_id": "holdout:mod24_zero_of_dvd",
+        "bucket": "linear_add",
+        "solved": true,
+        "attempts": 1,
+        "max_candidates": 4,
+        "elapsed_ms": 663.95,
+        "winner": "by omega"
+      },
+      {
+        "goal_id": "holdout:units24_xor_inv",
+        "bucket": "finite_decidable",
+        "solved": true,
+        "attempts": 1,
+        "max_candidates": 3,
+        "elapsed_ms": 666.33,
+        "winner": "by decide"
+      }
+    ]
+  },
+  "comparison": {
+    "attempts_saved": 16,
+    "pct_attempts_saved": 61.5,
+    "ms_saved": 10541.64,
+    "pct_ms_saved": 61.5,
+    "speedup_ratio": 2.6
+  },
+  "scope_note": "Constant-factor search-order speedup measured on 8 held-out pure Lean 4 mod-24 goals after warming up lean.exe. Not an asymptotic complexity claim."
+}

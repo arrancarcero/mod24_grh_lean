@@ -21,6 +21,10 @@ prof_*.txt
 # Nested upstream checkout (tracked via patches/grh-lean_v4371_port.patch + patches/new_files/)
 grh-lean/
 
+# Large regenerable ML dataset artifacts (rebuild via docs/scripts/build_ml_dataset.py)
+docs/archive/ml/ml_tuples_enriched.jsonl
+docs/archive/ml/premise_edges.jsonl
+
 # OS / editor artifacts
 .DS_Store
 Thumbs.db

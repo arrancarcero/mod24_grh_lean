@@ -1,0 +1,72 @@
+{
+  "generated_utc": "2026-12-28T21:20:53Z",
+  "elapsed_seconds": 16.47,
+  "config": {
+    "top_k_neighbors": 25,
+    "max_df_frac": 0.25,
+    "dedup_filter": "is_duplicate_statement == False",
+    "split_unit": "module (SHA-256 deterministic 80/10/10)"
+  },
+  "counts": {
+    "train": 21741,
+    "val": 3026,
+    "test": 2615,
+    "dropped_duplicates": 671,
+    "dropped_zero_premises": 5034,
+    "vocab_size": 21567,
+    "unique_train_premises": 23328
+  },
+  "val": {
+    "frequency_baseline": {
+      "n_eval": 3026,
+      "recall@1": 0.0114,
+      "recall@5": 0.0386,
+      "recall@10": 0.0605,
+      "recall@20": 0.0845,
+      "hit@1": 0.0909,
+      "hit@5": 0.2214,
+      "hit@10": 0.2987,
+      "hit@20": 0.3691,
+      "mrr": 0.1524
+    },
+    "tfidf_knn_ranker": {
+      "n_eval": 3026,
+      "recall@1": 0.0695,
+      "recall@5": 0.2038,
+      "recall@10": 0.2795,
+      "recall@20": 0.3586,
+      "hit@1": 0.2935,
+      "hit@5": 0.5519,
+      "hit@10": 0.6447,
+      "hit@20": 0.7151,
+      "mrr": 0.4072
+    }
+  },
+  "test": {
+    "frequency_baseline": {
+      "n_eval": 2615,
+      "recall@1": 0.0108,
+      "recall@5": 0.0384,
+      "recall@10": 0.0569,
+      "recall@20": 0.0808,
+      "hit@1": 0.1002,
+      "hit@5": 0.2367,
+      "hit@10": 0.3078,
+      "hit@20": 0.3801,
+      "mrr": 0.1654
+    },
+    "tfidf_knn_ranker": {
+      "n_eval": 2615,
+      "recall@1": 0.0718,
+      "recall@5": 0.1979,
+      "recall@10": 0.2696,
+      "recall@20": 0.3584,
+      "hit@1": 0.3151,
+      "hit@5": 0.5816,
+      "hit@10": 0.6704,
+      "hit@20": 0.743,
+      "mrr": 0.4324
+    }
+  },
+  "scope_note": "Empirical offline retrieval metrics against syntactic premise links. Does not certify Lean 4 kernel solvability; pair with lean_kernel_referee.py for verified-at-kernel hit rates."
+}

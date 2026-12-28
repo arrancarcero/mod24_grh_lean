@@ -42,14 +42,29 @@ mod24_grh_lean/
 ├── PrintPureMathAxioms.lean           # Stage 3 audit (8 declarations)
 ├── PrintMod24AndOddPerfectAxioms.lean # Stage 3 audit (10 declarations)
 ├── PrintEulerGoldbachAxioms.lean      # Stage 3 audit (10 declarations)
+├── patches/                           # Public-tree representation of modified upstream grh-lean/
+│   ├── upstream_info.txt              # Pins lsernau/grh-lean commit + reconstruction commands
+│   ├── grh-lean_v4371_port.patch      # Full v4.37.1 port diff (522 files changed)
+│   └── new_files/grh-compact/         # Added Mod24GRHCore.lean, Mod24GRH.lean & axiom scripts
 ├── setup_gcp_lean_vm.ps1              # Optional Linux cloud VM bootstrap script (unused in local finish)
-└── grh-lean/                          # Upstream lsernau/grh-lean fork (contains grh-compact v4.37.1 port)
+└── grh-lean/                          # (gitignored local checkout; reconstruct from patches/ below)
     └── grh-compact/
         ├── lakefile.toml
         ├── lake-manifest.json
         ├── lean-toolchain
         ├── src/                       # 796 modules (includes Mod24GRHCore.lean, Mod24GRH.lean)
         └── scripts/                   # PrintAxioms, PrintMod24CoreAxioms, PrintMod24UnconditionalAxioms
+```
+
+### Reconstructing `grh-lean/` Locally (from Public Tree)
+
+`grh-lean/` is excluded by `.gitignore` so upstream history is not vendored into this repo. To rebuild it locally:
+
+```powershell
+git clone https://github.com/lsernau/grh-lean.git grh-lean
+git -C grh-lean checkout 72fead102f663d5c7a407964a13dc0cf9d977207
+git -C grh-lean apply ..\patches\grh-lean_v4371_port.patch
+Copy-Item -Recurse -Force .\patches\new_files\* .\grh-lean\
 ```
 
 ## Verification Commands (PowerShell 5.1)

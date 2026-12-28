@@ -1,0 +1,70 @@
+{
+  "generated_utc": "2026-12-28T21:13:04Z",
+  "total_files": 1614,
+  "total_records": 33087,
+  "total_premise_edges": 207203,
+  "records_with_local_premises": 24211,
+  "records_with_mathlib_premises": 20642,
+  "mathlib_lookup_names": 155556,
+  "local_lookup_names": 26702,
+  "cross_repo_duplicate_records": 655,
+  "files_by_group": {
+    "mod24_grh_lean_stage2": 5,
+    "mod24_grh_lean_standalone": 3,
+    "grh-compact": 796,
+    "grh": 803,
+    "AllTheorems_extra": 7
+  },
+  "records_by_repo": {
+    "AllTheorems_extra": 182,
+    "grh": 23150,
+    "grh-compact": 9564,
+    "mod24_grh_lean": 191
+  },
+  "records_by_kind": {
+    "abbrev": 1768,
+    "class": 232,
+    "def": 5366,
+    "inductive": 12,
+    "instance": 274,
+    "lemma": 23014,
+    "structure": 573,
+    "theorem": 1848
+  },
+  "records_by_proof_style": {
+    "empty_or_opaque": 166,
+    "inductive": 12,
+    "structure_or_class": 805,
+    "tactic": 21921,
+    "term": 10183
+  },
+  "records_by_split": {
+    "test": 3067,
+    "train": 26350,
+    "val": 3670
+  },
+  "records_public_tracked": {
+    "true": 243,
+    "false": 32844
+  },
+  "leakage_audit": {
+    "split_unit": "module (SHA-256 deterministic 80/10/10)",
+    "total_modules": 1537,
+    "leaked_modules": 0,
+    "cross_split_duplicate_statements": 213,
+    "passed": true
+  },
+  "artifacts": {
+    "enriched_jsonl": {
+      "path": "docs/archive/ml/ml_tuples_enriched.jsonl",
+      "bytes": 80205388,
+      "sha256": "5b40526eb440f656257264d55f287d3ba28db60e416837dd440c832a252219fb"
+    },
+    "premise_edges_jsonl": {
+      "path": "docs/archive/ml/premise_edges.jsonl",
+      "bytes": 38268515,
+      "sha256": "f584ae46b789892b22c47640b3821cc739695af609dd60d1b199a2e061b915e2"
+    }
+  },
+  "scope_note": "Derived from static source parsing and syntactic identifier matching. Premise links are heuristic approximations, not kernel-elaborated proof-term dependencies. Formal re-verification requires the original .lean sources, lean-toolchain, and dependencies checked by the Lean 4 kernel."
+}
