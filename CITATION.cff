@@ -10,6 +10,7 @@ repository-code: "https://github.com/arrancarcero/mod24_grh_lean"
 url: "https://rpubs.com/R_Umbrella-Skycero"
 date-released: "2026-12-27"
 version: "0.1.0-pre"
+license: "Apache-2.0"
 keywords:
   - lean4
   - mathlib
