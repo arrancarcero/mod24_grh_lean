@@ -1,0 +1,56 @@
+{
+  "generated_utc": "2026-12-28T09:39:26Z",
+  "schema_columns": [
+    "module",
+    "file",
+    "kind",
+    "name",
+    "line",
+    "repo",
+    "namespace",
+    "full_name",
+    "toolchain",
+    "verified_status",
+    "sha256_file",
+    "signature_head"
+  ],
+  "mathlib_tuples_compatible": true,
+  "total_files": 1614,
+  "total_tuples": 33087,
+  "files_by_group": {
+    "mod24_grh_lean_stage2": 5,
+    "mod24_grh_lean_standalone": 3,
+    "grh-compact": 796,
+    "grh": 803,
+    "AllTheorems_extra": 7
+  },
+  "tuples_by_repo": {
+    "AllTheorems_extra": 182,
+    "grh": 23150,
+    "grh-compact": 9564,
+    "mod24_grh_lean": 191
+  },
+  "tuples_by_kind": {
+    "abbrev": 1768,
+    "class": 232,
+    "def": 5366,
+    "inductive": 12,
+    "instance": 274,
+    "lemma": 23014,
+    "structure": 573,
+    "theorem": 1848
+  },
+  "artifacts": {
+    "csv": {
+      "path": "docs/archive/formalization_tuples.csv",
+      "bytes": 12176116,
+      "sha256": "6cbfb3ef0433d339629f885f1b0e3776dce741112c1c2ef30063c6c8bdde5c7c"
+    },
+    "jsonl": {
+      "path": "docs/archive/formalization_tuples.jsonl",
+      "bytes": 17958750,
+      "sha256": "52140ec6c6da4b31f1282d8c31788c601c48170d4d5e6c2597d6c9d73efbda1f"
+    }
+  },
+  "scope_note": "Static metadata and provenance index only. Actual formal re-verification requires the original .lean sources, lean-toolchain, and dependencies (or Lean .export files)."
+}

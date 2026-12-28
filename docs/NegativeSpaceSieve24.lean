@@ -21,6 +21,14 @@ https://rpubs.com/R_Umbrella-Skycero) directly to the `9×9` digital-root wheel
      `8` spokes (exact complementary negative-space locus of primes!).
   6. `spoke_avoids_mod9_void_lanes`: Every integer on the `8` mod-24 spokes has digital root
      `dr n ∉ {0, 3, 6, 9}`, connecting the mod-24 sieve directly to the `9×9` Vedic Square.
+  7. `units24_cube_left_inv`, `units24_cube_right_inv`, `units24_cube_mul_hom`,
+     `units24_cube_order_two`: Exact group isomorphism `(ℤ/24ℤ)× ≅ (ℤ/2ℤ)³` — the `8` open
+     mod-24 spokes literally form the `8` vertices of a 3D cube under `(chiM4, chiM3, chi8)`.
+  8. `cell24_eq_tesseract_plus_16cell` & `cell24_vertex_degree_8_edges_96`: The regular 4D
+     **24-cell** (`24` distinct integer-scaled vertices on the 4-sphere `‖v‖² = 4`) splits
+     exactly as a disjoint union of an inscribed **tesseract (`16` vertices `{±1}⁴`)** and its
+     dual **16-cell (`8` vertices `±2·eᵢ`)**, with every vertex having exact degree `8` at
+     squared distance `4` (`24 × 8 / 2 = 96` edges).
 - **Tier B / Not Proved Here:**
   - The tesseract `(16, 24, 8)` matching is a combinatorial **count correspondence**, not a
     group isomorphism between tesseract faces and `C₂₄` (nor does the 3D deltoidal
@@ -421,6 +429,116 @@ theorem negative_space_prime_iff {n : Nat} (hn : 5 ≤ n) :
         have hqsp : onSpoke q := (onSpoke_iff_coprime_2_3 q).2 ⟨hq2, hq3⟩
         exact hno_prod ⟨d, q, hd5, hq5, hdsp, hqsp, hq.symm⟩
 
+-- ============================================================================
+-- 5. EXACT GROUP ISOMORPHISM `(ℤ/24ℤ)× ≅ (ℤ/2ℤ)³` (THE 8 CORNERS OF A 3D CUBE)
+-- ============================================================================
+
+/-- Vertex of the 3D cube `(ℤ/2ℤ)³`, storing the three real quadratic character bits
+    `(chiM4, chiM3, chi8)` where `false ↦ +1` and `true ↦ -1`. -/
+abbrev CubeVertex := Bool × Bool × Bool
+
+/-- Componentwise XOR multiplication on the 3D cube group `(ℤ/2ℤ)³`. -/
+def cubeMul (x y : CubeVertex) : CubeVertex :=
+  (xor x.1 y.1, xor x.2.1 y.2.1, xor x.2.2 y.2.2)
+
+/-- Maps a mod-24 residue `r` to its character-sign triple `(chiM4, chiM3, chi8)`. -/
+def unit24ToCube (r : Nat) : CubeVertex :=
+  (r % 4 == 3, r % 3 == 2, r % 8 == 3 || r % 8 == 5)
+
+/-- Explicit inverse map from `(ℤ/2ℤ)³` back to the `8` open spokes `{1,5,7,11,13,17,19,23}`. -/
+def cubeToUnit24 : CubeVertex → Nat
+  | (false, false, false) => 1
+  | (false, true,  true)  => 5
+  | (true,  false, false) => 7
+  | (true,  true,  true)  => 11
+  | (false, false, true)  => 13
+  | (false, true,  false) => 17
+  | (true,  false, true)  => 19
+  | (true,  true,  false) => 23
+
+theorem units24_cube_left_inv {r : Nat} (hr : onSpoke r) :
+    cubeToUnit24 (unit24ToCube (r % 24)) = r % 24 := by
+  unfold onSpoke at hr
+  rcases hr with h | h | h | h | h | h | h | h <;> rw [h] <;> rfl
+
+theorem units24_cube_right_inv (v : CubeVertex) :
+    unit24ToCube (cubeToUnit24 v) = v ∧ onSpoke (cubeToUnit24 v) := by
+  cases v with
+  | mk b0 p =>
+    cases p with
+    | mk b1 b2 =>
+      cases b0 <;> cases b1 <;> cases b2 <;> exact ⟨rfl, by simp [cubeToUnit24, onSpoke]⟩
+
+theorem units24_cube_mul_hom {a b : Nat} (ha : onSpoke a) (hb : onSpoke b) :
+    unit24ToCube ((a * b) % 24) = cubeMul (unit24ToCube (a % 24)) (unit24ToCube (b % 24)) := by
+  rw [Nat.mul_mod]
+  unfold onSpoke at ha hb
+  rcases ha with ha | ha | ha | ha | ha | ha | ha | ha <;>
+    rcases hb with hb | hb | hb | hb | hb | hb | hb | hb <;>
+    rw [ha, hb] <;> rfl
+
+theorem units24_cube_order_two (v : CubeVertex) :
+    cubeMul v v = (false, false, false) := by
+  cases v with
+  | mk b0 p =>
+    cases p with
+    | mk b1 b2 =>
+      cases b0 <;> cases b1 <;> cases b2 <;> rfl
+
+-- ============================================================================
+-- 6. EXACT 4D `24-CELL = TESSERACT (16) + 16-CELL (8)` DECOMPOSITION
+-- ============================================================================
+
+/-- Integer-scaled 4D coordinate vector `(x, y, z, w)` (unit radius scaled by `2`). -/
+abbrev Vec4 := Int × Int × Int × Int
+
+def normSq4 (v : Vec4) : Int :=
+  v.1 * v.1 + v.2.1 * v.2.1 + v.2.2.1 * v.2.2.1 + v.2.2.2 * v.2.2.2
+
+def distSq4 (u v : Vec4) : Int :=
+  let dx := u.1 - v.1
+  let dy := u.2.1 - v.2.1
+  let dz := u.2.2.1 - v.2.2.1
+  let dw := u.2.2.2 - v.2.2.2
+  dx * dx + dy * dy + dz * dz + dw * dw
+
+/-- The `16` vertices of the inscribed 4D tesseract: `{±1}⁴` (all at `‖v‖² = 4`). -/
+def tesseractVerts : List Vec4 :=
+  [(-1,-1,-1,-1), (-1,-1,-1, 1), (-1,-1, 1,-1), (-1,-1, 1, 1),
+   (-1, 1,-1,-1), (-1, 1,-1, 1), (-1, 1, 1,-1), (-1, 1, 1, 1),
+   ( 1,-1,-1,-1), ( 1,-1,-1, 1), ( 1,-1, 1,-1), ( 1,-1, 1, 1),
+   ( 1, 1,-1,-1), ( 1, 1,-1, 1), ( 1, 1, 1,-1), ( 1, 1, 1, 1)]
+
+/-- The `8` vertices of the dual 4D 16-cell (orthoplex): `±2·eᵢ` (all at `‖v‖² = 4`). -/
+def orthoplexVerts : List Vec4 :=
+  [( 2, 0, 0, 0), (-2, 0, 0, 0),
+   ( 0, 2, 0, 0), ( 0,-2, 0, 0),
+   ( 0, 0, 2, 0), ( 0, 0,-2, 0),
+   ( 0, 0, 0, 2), ( 0, 0, 0,-2)]
+
+/-- All `24` vertices of the regular 4D **24-cell** as `tesseract ⊔ 16-cell`. -/
+def cell24Verts : List Vec4 := tesseractVerts ++ orthoplexVerts
+
+/-- The 24-cell consists of `16` tesseract vertices plus `8` disjoint 16-cell vertices,
+    all lying exactly on the 4D sphere `x² + y² + z² + w² = 4`. -/
+theorem cell24_eq_tesseract_plus_16cell :
+    tesseractVerts.length = 16 ∧
+    orthoplexVerts.length = 8 ∧
+    cell24Verts.length = 24 ∧
+    cell24Verts.Nodup ∧
+    cell24Verts.all (fun v => normSq4 v == 4) = true := by
+  decide
+
+/-- Every vertex of the 24-cell has **exact degree `8`** at minimum nonzero squared distance `4`
+    (equal to the circumradius squared, giving `24 × 8 / 2 = 96` edges of the regular 24-cell). -/
+theorem cell24_vertex_degree_8_edges_96 :
+    cell24Verts.all (fun u =>
+      (cell24Verts.filter (fun v => distSq4 u v == 4)).length == 8) = true ∧
+    cell24Verts.all (fun u =>
+      cell24Verts.all (fun v => u == v || distSq4 u v >= 4)) = true ∧
+    24 * 8 / 2 = 96 := by
+  decide
+
 end NegativeSpaceSieve24
 
 #print axioms NegativeSpaceSieve24.mod24_partition_16_plus_8
@@ -431,3 +549,9 @@ end NegativeSpaceSieve24
 #print axioms NegativeSpaceSieve24.allUnitsSquareOne_24
 #print axioms NegativeSpaceSieve24.twenty_four_is_max_unit_square_mod
 #print axioms NegativeSpaceSieve24.negative_space_prime_iff
+#print axioms NegativeSpaceSieve24.units24_cube_left_inv
+#print axioms NegativeSpaceSieve24.units24_cube_right_inv
+#print axioms NegativeSpaceSieve24.units24_cube_mul_hom
+#print axioms NegativeSpaceSieve24.units24_cube_order_two
+#print axioms NegativeSpaceSieve24.cell24_eq_tesseract_plus_16cell
+#print axioms NegativeSpaceSieve24.cell24_vertex_degree_8_edges_96

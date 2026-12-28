@@ -29,7 +29,7 @@ mod24_grh_lean/
 │   ├── VEDIC_SQUARE_VISUAL_GUIDE.md   # Tiered guide + 0–9 / 9×9 Vedic Square chart
 │   ├── VedicSquare9x9.lean            # Standalone Lean 4.37.1 proof of exact 9×9 symmetries (13/13 clean)
 │   ├── InvariantMidpointExtension.lean # Standalone Lean 4.37.1 proof of Invariant Midpoint-Extension (20/20 clean)
-│   ├── NegativeSpaceSieve24.lean      # Standalone Lean 4.37.1 proof of Mod-24 Negative-Space Sieve (8/8 clean)
+│   ├── NegativeSpaceSieve24.lean      # Standalone Lean 4.37.1 proof of Mod-24 Negative-Space Sieve (14/14 clean)
 │   ├── figures/vedic_square_0_to_9.png
 │   └── PROMPT_ACTION_LOG.md           # Session 3 chronological prompt & swarm action ledger
 ├── Mod24AnalyticBridge.lean           # Stage 2 module 1 (imports Mod24GRHCore)
