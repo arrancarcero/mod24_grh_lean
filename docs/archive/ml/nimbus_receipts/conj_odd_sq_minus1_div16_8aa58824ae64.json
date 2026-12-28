@@ -1,0 +1,16 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T21:45:45+00:00",
+  "challenge_id": "conj:odd_sq_minus1_div16",
+  "outcome": "VERIFIED_FALSIFIED_COUNTEREXAMPLE",
+  "metrics": {
+    "family": "nimbus_hensel_odd_squares",
+    "statement": "theorem conj_odd_sq_div16 (n : Int) (h : n % 2 = 1) : (16 : Int) ∣ (n * n - 1)",
+    "counterexample": "n=3 -> (n^2 - 1) mod 16 = 8 != 0",
+    "falsify_ms": 0.004,
+    "lean_kernel_calls_saved": 3
+  },
+  "notes": "Killed by fast Python falsifier before spending Lean kernel time (failure-positive signal).",
+  "receipt_sha256": "8aa58824ae64c70de4d2b79ddb818b0fdfe184e92c2c60910e6a69e41b871d2d"
+}

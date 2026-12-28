@@ -1,0 +1,16 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T21:45:39+00:00",
+  "challenge_id": "conj:units_sq_eq1_mod16",
+  "outcome": "VERIFIED_FALSIFIED_COUNTEREXAMPLE",
+  "metrics": {
+    "family": "mod24_unit_involution_sweep",
+    "statement": "theorem conj_units_sq_eq1_mod16 : ∀ x : Fin 16, Nat.gcd x.val 16 = 1 → (x.val * x.val) % 16 = 1",
+    "counterexample": "x=3 -> (3^2) mod 16 = 9 != 1",
+    "falsify_ms": 0.004,
+    "lean_kernel_calls_saved": 3
+  },
+  "notes": "Killed by fast Python falsifier before spending Lean kernel time (failure-positive signal).",
+  "receipt_sha256": "67d90b485448cb7154de83436d43059523a42fa15c8f21283f7ceba763f6a9bb"
+}

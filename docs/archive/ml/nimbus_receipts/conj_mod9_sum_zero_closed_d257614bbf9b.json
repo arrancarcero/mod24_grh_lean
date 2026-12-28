@@ -1,0 +1,19 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T21:45:41+00:00",
+  "challenge_id": "conj:mod9_sum_zero_closed",
+  "outcome": "VERIFIED_LEAN4_KERNEL_PASS",
+  "metrics": {
+    "lean_version": "v4.37.1",
+    "family": "vedic_mod9_conjecture",
+    "subsumes_lemmas": 2,
+    "statement": "theorem conj_mod9_sum_zero (a b : Nat) (h : (a + b) % 9 = 0) : (a % 9 + b % 9) % 9 = 0",
+    "attempts": 1,
+    "kernel_ms": 673.77,
+    "winner_tactic": "by omega",
+    "sorry_free": true
+  },
+  "notes": "Conjecture-discovery candidate audited by Lean v4.37.1 kernel referee.",
+  "receipt_sha256": "d257614bbf9bd495d1dce82b433e32ac80a747c2b14a19d39063b34d8df24068"
+}

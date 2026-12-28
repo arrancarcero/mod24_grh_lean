@@ -1,0 +1,16 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T21:45:41+00:00",
+  "challenge_id": "conj:units24_fourth_eq_self",
+  "outcome": "VERIFIED_FALSIFIED_COUNTEREXAMPLE",
+  "metrics": {
+    "family": "mod24_unit_powers",
+    "statement": "theorem conj_units24_fourth_eq_self : ∀ x : Fin 24, Nat.gcd x.val 24 = 1 → (x.val ^ 4) % 24 = x.val",
+    "counterexample": "x=5 -> 5^4 mod 24 = 1",
+    "falsify_ms": 0.006,
+    "lean_kernel_calls_saved": 3
+  },
+  "notes": "Killed by fast Python falsifier before spending Lean kernel time (failure-positive signal).",
+  "receipt_sha256": "7f2174a9b4ec118f549ae01d114e961cd692ea4c6826b554e5056ec5fe61a01f"
+}

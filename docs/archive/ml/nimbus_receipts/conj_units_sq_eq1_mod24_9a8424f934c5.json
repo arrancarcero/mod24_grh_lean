@@ -1,0 +1,19 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T21:45:40+00:00",
+  "challenge_id": "conj:units_sq_eq1_mod24",
+  "outcome": "VERIFIED_LEAN4_KERNEL_PASS",
+  "metrics": {
+    "lean_version": "v4.37.1",
+    "family": "mod24_unit_involution_sweep",
+    "subsumes_lemmas": 8,
+    "statement": "theorem conj_units_sq_eq1_mod24 : ∀ x : Fin 24, Nat.gcd x.val 24 = 1 → (x.val * x.val) % 24 = 1",
+    "attempts": 1,
+    "kernel_ms": 697.89,
+    "winner_tactic": "by decide",
+    "sorry_free": true
+  },
+  "notes": "Conjecture-discovery candidate audited by Lean v4.37.1 kernel referee.",
+  "receipt_sha256": "9a8424f934c57e7c31c7d949e7e18df0494c7b834faeae3d8315c3f6a9784eb3"
+}

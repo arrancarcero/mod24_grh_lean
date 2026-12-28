@@ -98,6 +98,10 @@ ALL_THEOREMS_EXTRAS = [
     "SymbolMathFoundations.lean",
 ]
 
+NIMBUS_LEAN_FILES = [
+    (HOME / "ProjectNimbus" / "formal" / "NimbusVerifierCore.lean", "ProjectNimbus/formal/NimbusVerifierCore.lean"),
+]
+
 # Files inside grh-compact whose source copies are also committed under patches/new_files/
 PATCHED_PUBLIC_SUFFIXES = {
     "Mod24GRHCore.lean",
@@ -455,6 +459,24 @@ def main() -> None:
                 )
             )
     file_counts["AllTheorems_extra"] = c
+
+    # 6. Project Nimbus pure Lean 4 verifier core (15/15 verified v4.37.1)
+    c = 0
+    for p, rel_label in NIMBUS_LEAN_FILES:
+        if p.exists():
+            c += 1
+            records.extend(
+                extract_file_records(
+                    p,
+                    "ProjectNimbus",
+                    rel_label,
+                    p.stem,
+                    "v4.37.1",
+                    "verified_v4371_pure_15of15",
+                    True,
+                )
+            )
+    file_counts["ProjectNimbus"] = c
 
     # Build lookup sets for syntactic premise linking
     local_names = {

@@ -1,0 +1,19 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T21:45:43+00:00",
+  "challenge_id": "conj:odd_sq_minus1_div4",
+  "outcome": "VERIFIED_LEAN4_KERNEL_FAIL",
+  "metrics": {
+    "lean_version": "v4.37.1",
+    "family": "nimbus_hensel_odd_squares",
+    "subsumes_lemmas": 1,
+    "statement": "theorem conj_odd_sq_div4 (n : Int) (h : n % 2 = 1) : (4 : Int) ∣ (n * n - 1)",
+    "attempts": 3,
+    "kernel_ms": 2020.14,
+    "winner_tactic": "",
+    "sorry_free": false
+  },
+  "notes": "Conjecture-discovery candidate audited by Lean v4.37.1 kernel referee.",
+  "receipt_sha256": "6882a167e83b0d3c2e7d5953eeed095b5a13df267a6bf759759a35d0f1e03f3d"
+}

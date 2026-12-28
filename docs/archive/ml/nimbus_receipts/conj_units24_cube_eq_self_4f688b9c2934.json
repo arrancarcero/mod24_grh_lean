@@ -1,0 +1,19 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T21:45:41+00:00",
+  "challenge_id": "conj:units24_cube_eq_self",
+  "outcome": "VERIFIED_LEAN4_KERNEL_PASS",
+  "metrics": {
+    "lean_version": "v4.37.1",
+    "family": "mod24_unit_powers",
+    "subsumes_lemmas": 8,
+    "statement": "theorem conj_units24_cube_eq_self : ∀ x : Fin 24, Nat.gcd x.val 24 = 1 → (x.val ^ 3) % 24 = x.val",
+    "attempts": 1,
+    "kernel_ms": 663.56,
+    "winner_tactic": "by decide",
+    "sorry_free": true
+  },
+  "notes": "Conjecture-discovery candidate audited by Lean v4.37.1 kernel referee.",
+  "receipt_sha256": "4f688b9c29340342f01e98719b98d7f20bb158dd1f2325d02a0eb5b60f0bbcfc"
+}

@@ -1,0 +1,16 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T21:45:41+00:00",
+  "challenge_id": "conj:mod9_mul_eq1_implies_both1",
+  "outcome": "VERIFIED_FALSIFIED_COUNTEREXAMPLE",
+  "metrics": {
+    "family": "vedic_mod9_conjecture",
+    "statement": "theorem conj_mod9_mul_eq1 (a b : Nat) (h : (a * b) % 9 = 1) : a % 9 = 1 ∧ b % 9 = 1",
+    "counterexample": "a=2, b=5 -> (2*5) mod 9 = 1",
+    "falsify_ms": 0.005,
+    "lean_kernel_calls_saved": 2
+  },
+  "notes": "Killed by fast Python falsifier before spending Lean kernel time (failure-positive signal).",
+  "receipt_sha256": "961d4db89c9b1ec35244c5d2ebea7b0a4e6bdb25c07ac12129bd63896f3a0859"
+}

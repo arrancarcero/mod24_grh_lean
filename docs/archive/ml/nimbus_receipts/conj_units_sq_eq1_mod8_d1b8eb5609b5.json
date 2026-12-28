@@ -1,0 +1,19 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T21:45:39+00:00",
+  "challenge_id": "conj:units_sq_eq1_mod8",
+  "outcome": "VERIFIED_LEAN4_KERNEL_PASS",
+  "metrics": {
+    "lean_version": "v4.37.1",
+    "family": "mod24_unit_involution_sweep",
+    "subsumes_lemmas": 2,
+    "statement": "theorem conj_units_sq_eq1_mod8 : ∀ x : Fin 8, Nat.gcd x.val 8 = 1 → (x.val * x.val) % 8 = 1",
+    "attempts": 1,
+    "kernel_ms": 670.97,
+    "winner_tactic": "by decide",
+    "sorry_free": true
+  },
+  "notes": "Conjecture-discovery candidate audited by Lean v4.37.1 kernel referee.",
+  "receipt_sha256": "d1b8eb5609b5fafa699fa638d4408fc21b12647fee226047ded33d51745558b3"
+}

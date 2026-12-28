@@ -1,0 +1,151 @@
+{
+  "generated_utc": "2026-12-28T21:45:45Z",
+  "lean_version": "v4.37.1",
+  "total_proposed": 14,
+  "falsified_fast": 7,
+  "verified_kernel_pass": 5,
+  "unsolved_survived_falsifier": 2,
+  "results": [
+    {
+      "id": "conj:units_sq_eq1_mod8",
+      "family": "mod24_unit_involution_sweep",
+      "status": "verified",
+      "subsumes_lemmas": 2,
+      "attempts": 1,
+      "kernel_ms": 670.97,
+      "winner_tactic": "by decide",
+      "receipt_sha256": "d1b8eb5609b5fafa699fa638d4408fc21b12647fee226047ded33d51745558b3",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_units_sq_eq1_mod8_d1b8eb5609b5.json"
+    },
+    {
+      "id": "conj:units_sq_eq1_mod12",
+      "family": "mod24_unit_involution_sweep",
+      "status": "verified",
+      "subsumes_lemmas": 2,
+      "attempts": 1,
+      "kernel_ms": 653.42,
+      "winner_tactic": "by decide",
+      "receipt_sha256": "aa10aca8eef18eda0c78fcd19b904180cba45d7fcf1418d46ea28a2b5554a8cd",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_units_sq_eq1_mod12_aa10aca8eef1.json"
+    },
+    {
+      "id": "conj:units_sq_eq1_mod16",
+      "family": "mod24_unit_involution_sweep",
+      "status": "falsified",
+      "counterexample": "x=3 -> (3^2) mod 16 = 9 != 1",
+      "falsify_ms": 0.004,
+      "receipt_sha256": "67d90b485448cb7154de83436d43059523a42fa15c8f21283f7ceba763f6a9bb",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_units_sq_eq1_mod16_67d90b485448.json"
+    },
+    {
+      "id": "conj:units_sq_eq1_mod20",
+      "family": "mod24_unit_involution_sweep",
+      "status": "falsified",
+      "counterexample": "x=3 -> (3^2) mod 20 = 9 != 1",
+      "falsify_ms": 0.002,
+      "receipt_sha256": "9077599230209686a914720a670c3e30d91587756b9b75177e00a07119fa7dd0",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_units_sq_eq1_mod20_907759923020.json"
+    },
+    {
+      "id": "conj:units_sq_eq1_mod24",
+      "family": "mod24_unit_involution_sweep",
+      "status": "verified",
+      "subsumes_lemmas": 8,
+      "attempts": 1,
+      "kernel_ms": 697.89,
+      "winner_tactic": "by decide",
+      "receipt_sha256": "9a8424f934c57e7c31c7d949e7e18df0494c7b834faeae3d8315c3f6a9784eb3",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_units_sq_eq1_mod24_9a8424f934c5.json"
+    },
+    {
+      "id": "conj:units_sq_eq1_mod30",
+      "family": "mod24_unit_involution_sweep",
+      "status": "falsified",
+      "counterexample": "x=7 -> (7^2) mod 30 = 19 != 1",
+      "falsify_ms": 0.004,
+      "receipt_sha256": "4e181b4f8eb9c080ca245345046449b3c7ad9d3f4e9d0d8661ed57240d53d708",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_units_sq_eq1_mod30_4e181b4f8eb9.json"
+    },
+    {
+      "id": "conj:units_sq_eq1_mod32",
+      "family": "mod24_unit_involution_sweep",
+      "status": "falsified",
+      "counterexample": "x=3 -> (3^2) mod 32 = 9 != 1",
+      "falsify_ms": 0.003,
+      "receipt_sha256": "6a53a0c3d268e227c65cb6f05a5a1cb9edcdec2a1e5273c8b58757882aa4ebe9",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_units_sq_eq1_mod32_6a53a0c3d268.json"
+    },
+    {
+      "id": "conj:units24_cube_eq_self",
+      "family": "mod24_unit_powers",
+      "status": "verified",
+      "subsumes_lemmas": 8,
+      "attempts": 1,
+      "kernel_ms": 663.56,
+      "winner_tactic": "by decide",
+      "receipt_sha256": "4f688b9c29340342f01e98719b98d7f20bb158dd1f2325d02a0eb5b60f0bbcfc",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_units24_cube_eq_self_4f688b9c2934.json"
+    },
+    {
+      "id": "conj:units24_fourth_eq_self",
+      "family": "mod24_unit_powers",
+      "status": "falsified",
+      "counterexample": "x=5 -> 5^4 mod 24 = 1",
+      "falsify_ms": 0.006,
+      "receipt_sha256": "7f2174a9b4ec118f549ae01d114e961cd692ea4c6826b554e5056ec5fe61a01f",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_units24_fourth_eq_self_7f2174a9b4ec.json"
+    },
+    {
+      "id": "conj:mod9_mul_eq1_implies_both1",
+      "family": "vedic_mod9_conjecture",
+      "status": "falsified",
+      "counterexample": "a=2, b=5 -> (2*5) mod 9 = 1",
+      "falsify_ms": 0.005,
+      "receipt_sha256": "961d4db89c9b1ec35244c5d2ebea7b0a4e6bdb25c07ac12129bd63896f3a0859",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_mod9_mul_eq1_implies_both1_961d4db89c9b.json"
+    },
+    {
+      "id": "conj:mod9_sum_zero_closed",
+      "family": "vedic_mod9_conjecture",
+      "status": "verified",
+      "subsumes_lemmas": 2,
+      "attempts": 1,
+      "kernel_ms": 673.77,
+      "winner_tactic": "by omega",
+      "receipt_sha256": "d257614bbf9bd495d1dce82b433e32ac80a747c2b14a19d39063b34d8df24068",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_mod9_sum_zero_closed_d257614bbf9b.json"
+    },
+    {
+      "id": "conj:odd_sq_minus1_div4",
+      "family": "nimbus_hensel_odd_squares",
+      "status": "unsolved",
+      "subsumes_lemmas": 1,
+      "attempts": 3,
+      "kernel_ms": 2020.14,
+      "winner_tactic": "",
+      "receipt_sha256": "6882a167e83b0d3c2e7d5953eeed095b5a13df267a6bf759759a35d0f1e03f3d",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_odd_sq_minus1_div4_6882a167e83b.json"
+    },
+    {
+      "id": "conj:odd_sq_minus1_div8",
+      "family": "nimbus_hensel_odd_squares",
+      "status": "unsolved",
+      "subsumes_lemmas": 3,
+      "attempts": 3,
+      "kernel_ms": 2002.49,
+      "winner_tactic": "",
+      "receipt_sha256": "763dedca7d1acd55de39da089f59b6c0625c70d33173a121d7cd909eaa71438f",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_odd_sq_minus1_div8_763dedca7d1a.json"
+    },
+    {
+      "id": "conj:odd_sq_minus1_div16",
+      "family": "nimbus_hensel_odd_squares",
+      "status": "falsified",
+      "counterexample": "n=3 -> (n^2 - 1) mod 16 = 8 != 0",
+      "falsify_ms": 0.004,
+      "receipt_sha256": "8aa58824ae64c70de4d2b79ddb818b0fdfe184e92c2c60910e6a69e41b871d2d",
+      "receipt_file": "docs/archive/ml/nimbus_receipts/conj_odd_sq_minus1_div16_8aa58824ae64.json"
+    }
+  ],
+  "scope_note": "Demonstrates automated Propose -> Falsify -> Verify -> Nimbus-Receipt loop over finite template families from mod24_grh_lean and NimbusVerifierCore.lean."
+}

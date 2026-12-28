@@ -1,0 +1,16 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T21:45:40+00:00",
+  "challenge_id": "conj:units_sq_eq1_mod30",
+  "outcome": "VERIFIED_FALSIFIED_COUNTEREXAMPLE",
+  "metrics": {
+    "family": "mod24_unit_involution_sweep",
+    "statement": "theorem conj_units_sq_eq1_mod30 : ∀ x : Fin 30, Nat.gcd x.val 30 = 1 → (x.val * x.val) % 30 = 1",
+    "counterexample": "x=7 -> (7^2) mod 30 = 19 != 1",
+    "falsify_ms": 0.004,
+    "lean_kernel_calls_saved": 3
+  },
+  "notes": "Killed by fast Python falsifier before spending Lean kernel time (failure-positive signal).",
+  "receipt_sha256": "4e181b4f8eb9c080ca245345046449b3c7ad9d3f4e9d0d8661ed57240d53d708"
+}

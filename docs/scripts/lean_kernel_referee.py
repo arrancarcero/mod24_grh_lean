@@ -14,6 +14,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import subprocess
@@ -111,6 +112,36 @@ def check_candidate(
             }
 
 
+def make_nimbus_receipt(
+    challenge_id: str,
+    outcome: str,
+    metrics: dict,
+    notes: str,
+) -> dict:
+    """Create a Project Nimbus-compatible receipt with canonical SHA-256 digest."""
+    body = {
+        "protocol": "Project Nimbus v1.0",
+        "signature": "Visigoth Horizon Vigil",
+        "timestamp_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+00:00"),
+        "challenge_id": challenge_id,
+        "outcome": outcome,
+        "metrics": metrics,
+        "notes": notes,
+    }
+    canonical = json.dumps(body, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
+    body["receipt_sha256"] = hashlib.sha256(canonical).hexdigest()
+    return body
+
+
+def write_nimbus_receipt(receipt_dir: Path, receipt: dict) -> Path:
+    receipt_dir.mkdir(parents=True, exist_ok=True)
+    short_hash = receipt["receipt_sha256"][:12]
+    safe_id = "".join(ch if ch.isalnum() or ch in "_-" else "_" for ch in receipt["challenge_id"])
+    out_path = receipt_dir / f"{safe_id}_{short_hash}.json"
+    out_path.write_text(json.dumps(receipt, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return out_path
+
+
 def run_goals(
     lean_exe: Path,
     goals: list[dict],
@@ -118,19 +149,29 @@ def run_goals(
     preamble: str = "",
     timeout_s: float = 20.0,
     stop_on_first_pass: bool = True,
+    receipt_dir: Path | None = None,
 ) -> dict:
     feedback_path.parent.mkdir(parents=True, exist_ok=True)
     solved = 0
     total_attempts = 0
     total_ms = 0.0
+    receipts_written = 0
 
     with feedback_path.open("a", encoding="utf-8", newline="\n") as f_log:
         for goal in goals:
             goal_solved = False
+            winner = ""
+            attempts_for_goal = 0
+            ms_for_goal = 0.0
+            last_verdict: dict = {}
+
             for rank, cand in enumerate(goal["candidates"], start=1):
                 verdict = check_candidate(lean_exe, preamble, goal["statement"], cand, timeout_s)
                 total_attempts += 1
+                attempts_for_goal += 1
                 total_ms += verdict["elapsed_ms"]
+                ms_for_goal += verdict["elapsed_ms"]
+                last_verdict = verdict
                 row = {
                     "timestamp_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                     "goal_id": goal["goal_id"],
@@ -146,11 +187,42 @@ def run_goals(
                 )
                 if verdict["status"] == "pass":
                     goal_solved = True
+                    winner = cand
                     solved += 1
                     if stop_on_first_pass:
                         break
             if not goal_solved:
                 print(f"  [UNSOLVED] {goal['goal_id']}")
+
+            if receipt_dir is not None:
+                outcome = (
+                    "VERIFIED_LEAN4_KERNEL_PASS"
+                    if goal_solved
+                    else (
+                        "VERIFIED_LEAN4_SORRY_REJECTED"
+                        if last_verdict.get("status") == "sorry_rejected"
+                        else (
+                            "VERIFIED_LEAN4_KERNEL_TIMEOUT"
+                            if last_verdict.get("status") == "timeout"
+                            else "VERIFIED_LEAN4_KERNEL_FAIL"
+                        )
+                    )
+                )
+                receipt = make_nimbus_receipt(
+                    challenge_id=goal["goal_id"],
+                    outcome=outcome,
+                    metrics={
+                        "lean_version": "v4.37.1",
+                        "statement": goal["statement"],
+                        "attempts": attempts_for_goal,
+                        "total_ms": round(ms_for_goal, 2),
+                        "winner_tactic": winner,
+                        "sorry_free": bool(last_verdict.get("sorry_free", False)),
+                    },
+                    notes="Failure-positive Lean 4.37.1 kernel referee receipt.",
+                )
+                write_nimbus_receipt(receipt_dir, receipt)
+                receipts_written += 1
 
     return {
         "goals_total": len(goals),
@@ -158,6 +230,7 @@ def run_goals(
         "total_attempts": total_attempts,
         "total_ms": round(total_ms, 2),
         "feedback_log": str(feedback_path),
+        "receipts_written": receipts_written,
     }
 
 
