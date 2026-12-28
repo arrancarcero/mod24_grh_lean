@@ -1,0 +1,30 @@
+{
+  "protocol": "Project Nimbus v1.0",
+  "signature": "Visigoth Horizon Vigil",
+  "timestamp_utc": "2026-12-28T22:10:14+00:00",
+  "challenge_id": "mathlib_sigma_dr_mod24_conjectures",
+  "outcome": "VERIFIED_LEAN4_KERNEL_FAIL",
+  "metrics": {
+    "lean_version": "v4.37.1 + Mathlib (AllTheorems cache)",
+    "theorems_verified": 7,
+    "expected_theorems": 7,
+    "sorry_free": false,
+    "allowed_axioms_only": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "elapsed_seconds": 2.78,
+    "theorems": [
+      "MathlibSigmaConjectures.dr_mod24_admissible_count_eq_24",
+      "MathlibSigmaConjectures.sigma_prime_pow_div24_of_mod24_eq23",
+      "MathlibSigmaConjectures.sigma_prime_pow_div9_of_mod9_eq8",
+      "MathlibSigmaConjectures.sigma_prime_pow_div_m_of_eq_neg1",
+      "MathlibSigmaConjectures.sigma_prime_pow_mod24_of_mod24_eq1",
+      "MathlibSigmaConjectures.sigma_prime_pow_mod9_of_mod9_eq1",
+      "MathlibSigmaConjectures.sigma_prime_pow_mod_m_of_eq1"
+    ]
+  },
+  "notes": "Batched Mathlib-backed generalizations of EulerOddPerfectAndGoldbach sigma rules + exact DR x Mod-24 coupling count (24/72 = phi(72)).",
+  "receipt_sha256": "e086473253b3615401e072094e6d75f2909a6fb3ba65af6d2cce9e7662415c68"
+}

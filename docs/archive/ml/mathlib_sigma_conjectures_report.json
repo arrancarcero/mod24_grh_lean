@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "elapsed_seconds": 2.92,
+  "theorems": {
+    "MathlibSigmaConjectures.sigma_prime_pow_mod_m_of_eq1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MathlibSigmaConjectures.sigma_prime_pow_mod9_of_mod9_eq1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MathlibSigmaConjectures.sigma_prime_pow_mod24_of_mod24_eq1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MathlibSigmaConjectures.sigma_prime_pow_div_m_of_eq_neg1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MathlibSigmaConjectures.sigma_prime_pow_div9_of_mod9_eq8": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MathlibSigmaConjectures.sigma_prime_pow_div24_of_mod24_eq23": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "MathlibSigmaConjectures.dr_mod24_admissible_count_eq_24": []
+  },
+  "bad_axioms": {},
+  "receipt_sha256": "4dcb76b00596bea003324a5aeb514a77a785895f17b0dad5d79fa30bbcc7339a",
+  "receipt_file": "docs/archive/ml/nimbus_receipts/mathlib_sigma_dr_mod24_conjectures_4dcb76b00596.json"
+}

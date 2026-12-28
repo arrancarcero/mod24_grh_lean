@@ -1,0 +1,55 @@
+{
+  "generated_utc": "2026-12-28T22:07:34Z",
+  "prime_range": "[5, 1000000]",
+  "num_primes_gt3": 78496,
+  "exact_algebra": {
+    "theoretical_dr_x_mod24_grid": 72,
+    "observed_distinct_dr_mod24_pairs": 24,
+    "expected_admissible_pairs_phi72": 24,
+    "reduction_factor_from_gcd_9_24": 3,
+    "mod24_ordered_pairs_per_N": [
+      8
+    ],
+    "mod24_unordered_pairs_per_N": {
+      "min": 4,
+      "max": 8,
+      "avg": 4.5
+    },
+    "mod72_ordered_pairs_per_N": [
+      24
+    ],
+    "mod72_unordered_pairs_per_N": {
+      "min": 12,
+      "max": 16,
+      "avg": 12.5
+    },
+    "grid_survival_mod24_vs_mod72": {
+      "ordered_over_full_m2_mod24": 0.013889,
+      "ordered_over_full_m2_mod72": 0.00463,
+      "ordered_over_units2_mod24": 0.125,
+      "ordered_over_units2_mod72": 0.041667,
+      "extra_constant_factor_from_dr_over_mod24": 3.0
+    }
+  },
+  "uniformity_mod72_primes": {
+    "expected_per_class": 3270.67,
+    "chi2": 2.27,
+    "df": 23,
+    "reduced_chi2": 0.099,
+    "min_class": {
+      "r_mod72": 49,
+      "count": 3234
+    },
+    "max_class": {
+      "r_mod72": 35,
+      "count": 3294
+    }
+  },
+  "semiprime_anti_leakage_check": {
+    "n_semiprimes": 20000,
+    "prime_pool_range": "[10000, 100000]",
+    "coverage_mod24": "20000/20000",
+    "coverage_mod72": "20000/20000"
+  },
+  "scope_note": "Adding DR (mod 9) to mod 24 yields mod 72 = lcm(9, 24), which cuts the unit-pair residue search grid by a FIXED constant factor of 3x (1/24 vs 1/8 of unit pairs, or 1/216 vs 1/72 of full m^2 grid). This is a fixed constant-factor wheel/residue filter, NOT an asymptotic improvement in integer factoring complexity."
+}
