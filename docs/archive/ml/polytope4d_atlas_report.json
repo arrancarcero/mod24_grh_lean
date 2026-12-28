@@ -1,0 +1,114 @@
+{
+  "lean_passed": true,
+  "lean_elapsed_seconds": 0.85,
+  "theorems": {
+    "Polytope4DAtlas.dual4D_preserves_euler": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Polytope4DAtlas.all_6_regular_4d_euler": [],
+    "Polytope4DAtlas.cell24_eq_tesseract_plus_16cell": [],
+    "Polytope4DAtlas.cell24_edge_factorizations": []
+  },
+  "polytopes_4d": [
+    {
+      "name": "5-cell (4-simplex)",
+      "V": 5,
+      "E": 10,
+      "F": 10,
+      "C": 5,
+      "euler_4d_check": true,
+      "dual": "5-cell (self-dual)",
+      "mod_rings_matching_V_eq_phi_m": [],
+      "mod_rings_matching_C_eq_phi_m": [],
+      "note": "Minimal 4D simplex"
+    },
+    {
+      "name": "8-cell (Tesseract)",
+      "V": 16,
+      "E": 32,
+      "F": 24,
+      "C": 8,
+      "euler_4d_check": true,
+      "dual": "16-cell",
+      "mod_rings_matching_V_eq_phi_m": [
+        40,
+        48,
+        60
+      ],
+      "mod_rings_matching_C_eq_phi_m": [
+        16,
+        20,
+        24,
+        30
+      ],
+      "note": "16 vertices + 8 cells; 24 square faces"
+    },
+    {
+      "name": "16-cell (Orthoplex)",
+      "V": 8,
+      "E": 24,
+      "F": 32,
+      "C": 16,
+      "euler_4d_check": true,
+      "dual": "8-cell (Tesseract)",
+      "mod_rings_matching_V_eq_phi_m": [
+        16,
+        20,
+        24,
+        30
+      ],
+      "mod_rings_matching_C_eq_phi_m": [
+        40,
+        48,
+        60
+      ],
+      "note": "8 vertices = mod-24 cube count"
+    },
+    {
+      "name": "24-cell",
+      "V": 24,
+      "E": 96,
+      "F": 96,
+      "C": 24,
+      "euler_4d_check": true,
+      "dual": "24-cell (self-dual)",
+      "mod_rings_matching_V_eq_phi_m": [
+        72,
+        90
+      ],
+      "mod_rings_matching_C_eq_phi_m": [
+        72,
+        90
+      ],
+      "note": "24 = 16 (tesseract) + 8 (16-cell) = phi(72)"
+    },
+    {
+      "name": "120-cell",
+      "V": 600,
+      "E": 1200,
+      "F": 720,
+      "C": 120,
+      "euler_4d_check": true,
+      "dual": "600-cell",
+      "mod_rings_matching_V_eq_phi_m": [],
+      "mod_rings_matching_C_eq_phi_m": [],
+      "note": "120 dodecahedral cells"
+    },
+    {
+      "name": "600-cell",
+      "V": 120,
+      "E": 720,
+      "F": 1200,
+      "C": 600,
+      "euler_4d_check": true,
+      "dual": "120-cell",
+      "mod_rings_matching_V_eq_phi_m": [],
+      "mod_rings_matching_C_eq_phi_m": [],
+      "note": "600 tetrahedral cells"
+    }
+  ],
+  "receipt_sha256": "0d5ae530c69ce33682e634e00e970ed29dc0c8d88bf60f7c699cb533040162f4",
+  "receipt_file": "docs/archive/ml/nimbus_receipts/polytope4d_atlas_0d5ae530c69c.json"
+}
