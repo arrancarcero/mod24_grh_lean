@@ -74,6 +74,18 @@ if ($FullAudit) {
     if ($LASTEXITCODE -ne 0) {
         throw "build_grh_bounded.py failed with exit code $LASTEXITCODE"
     }
+    # Recount the artifacts produced by this build before the final check.
+    $cmpOlItems = @(Get-ChildItem $compactOlean -Recurse -Filter "*.olean" -ErrorAction SilentlyContinue | Where-Object { $_.Length -gt 64 })
+    $topValid = 0
+    foreach ($m in $topModules) {
+        $p = Join-Path $root "$m.olean"
+        if ((Test-Path $p) -and ((Get-Item $p).Length -gt 64)) {
+            $topValid++
+        }
+    }
+    $cmpOlMB = ($cmpOlItems | Measure-Object -Property Length -Sum).Sum / 1MB
+    Write-Output ("After build, grh-compact: {0} / {1} valid .oleans ({2:N1} MB)" -f $cmpOlItems.Count, $cmpSrcCount, $cmpOlMB)
+    Write-Output ("After build, Stage 2 top: {0} / {1} valid .oleans" -f $topValid, $topModules.Count)
 }
 
 if (Test-Path $ReportPath) {
