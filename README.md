@@ -1,6 +1,6 @@
 # `mod24_grh_lean` — Lean 4.37.1 Mod-24, GRH & Odd Perfect Number Formalization
 
-Self-contained Windows verification scaffold for the `mod24_grh_lean` formalization built on Lean/Mathlib `v4.37.1` (reusing the precompiled Mathlib `v4.37.1` `.olean` cache in `%USERPROFILE%\AllTheorems` via `LEAN_PATH`).
+Windows verification scaffold for the `mod24_grh_lean` formalization built on Lean/Mathlib `v4.37.1`. It reuses the precompiled Mathlib `v4.37.1` `.olean` cache in `%USERPROFILE%\AllTheorems` via `LEAN_PATH` when that cache is present, and otherwise uses the dependencies in `grh-lean\grh-compact`.
 
 ## Verified Status (`2026-12-27T23:12:13Z`)
 
@@ -67,14 +67,33 @@ git -C grh-lean apply ..\patches\grh-lean_v4371_port.patch
 Copy-Item -Recurse -Force .\patches\new_files\* .\grh-lean\
 ```
 
+### Downloading Mathlib (if you do not have `AllTheorems`)
+
+The commands above restore the source files only. If you do not already have a precompiled Mathlib `v4.37.1` cache in `%USERPROFILE%\AllTheorems`, install Lean with [elan](https://github.com/leanprover/elan), then run the following from the repository root:
+
+```powershell
+elan toolchain install leanprover/lean4:v4.37.1
+Push-Location .\grh-lean\grh-compact
+lake exe cache get
+Pop-Location
+```
+
+After the download succeeds, run the full audit:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\verify.ps1 -FullAudit
+```
+
+A fresh reviewer should run this full audit first, because the quick `-CheckOnly` mode requires the project to have been built already.
+
 ## Verification Commands (PowerShell 5.1)
 
 ```powershell
 # Fast read-only integrity check (.olean counts, sizes, stray lean.exe, final_audit_report.txt)
-.\verify.ps1 -CheckOnly
+powershell -ExecutionPolicy Bypass -File .\verify.ps1 -CheckOnly
 
 # Full Stage 1 + Stage 2 + Stage 3 rebuild/audit (single bounded lean.exe process)
-.\verify.ps1 -FullAudit
+powershell -ExecutionPolicy Bypass -File .\verify.ps1 -FullAudit
 
 # Equivalent direct invocation
 python .\build_grh_bounded.py --workers 1 --report .\final_audit_report.txt
