@@ -45,8 +45,15 @@ $cmpSrcCount = (Get-ChildItem $compactSrc -Recurse -Filter "*.lean").Count
 $cmpOlItems = Get-ChildItem $compactOlean -Recurse -Filter "*.olean" -ErrorAction SilentlyContinue | Where-Object { $_.Length -gt 64 }
 $cmpOlMB = ($cmpOlItems | Measure-Object -Property Length -Sum).Sum / 1MB
 
-$grhSrcCount = (Get-ChildItem $grhSrc -Recurse -Filter "*.lean").Count
-$grhOlItems = Get-ChildItem $grhOlean -Recurse -Filter "*.olean" -ErrorAction SilentlyContinue | Where-Object { $_.Length -gt 64 }
+$checkOtherEdition = Test-Path $grhSrc
+$grhSrcCount = 0
+$grhOlItems = @()
+if ($checkOtherEdition) {
+    $grhSrcCount = (Get-ChildItem $grhSrc -Recurse -Filter "*.lean").Count
+    $grhOlItems = @(Get-ChildItem $grhOlean -Recurse -Filter "*.olean" -ErrorAction SilentlyContinue | Where-Object { $_.Length -gt 64 })
+} else {
+    Write-Host "Separate grh edition not found in AllTheorems; skipping its artifact count (the full audit builds and checks grh-compact)."
+}
 $grhOlMB = ($grhOlItems | Measure-Object -Property Length -Sum).Sum / 1MB
 
 $topValid = 0

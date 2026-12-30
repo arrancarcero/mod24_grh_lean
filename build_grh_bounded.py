@@ -20,9 +20,11 @@ from collections import defaultdict, deque
 from pathlib import Path
 from typing import Callable
 
-ALL_THEOREMS = Path.home() / "AllTheorems"
 MOD24_ROOT = Path(__file__).resolve().parent
 BASE = MOD24_ROOT / "grh-lean" / "grh-compact"
+ALL_THEOREMS = Path.home() / "AllTheorems"
+if not (ALL_THEOREMS / ".lake" / "packages" / "mathlib" / ".lake" / "build" / "lib" / "lean" / "Mathlib.olean").is_file():
+    ALL_THEOREMS = BASE
 SRC = BASE / "src"
 OUT_LIB = BASE / ".lake" / "build" / "lib" / "lean"
 LEAN_EXE = Path.home() / ".elan" / "toolchains" / "leanprover--lean4---v4.37.1" / "bin" / "lean.exe"
