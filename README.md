@@ -30,11 +30,14 @@ mod24_grh_lean/
 ├── SWARM_PORT_DOCUMENTATION.md        # Engineering report, Mathlib migration catalog & final addendum
 ├── docs/
 │   ├── PLAIN_ENGLISH_MASTER_GUIDE.md  # Full plain-English guide to the math & swarm process
+│   ├── ML_LEAN_NIMBUS_GUIDE.md        # Companion ML / Lean / Nimbus guide
 │   ├── VEDIC_SQUARE_VISUAL_GUIDE.md   # Tiered guide + 0–9 / 9×9 Vedic Square chart
 │   ├── VedicSquare9x9.lean            # Standalone Lean 4.37.1 proof of exact 9×9 symmetries (13/13 clean)
 │   ├── InvariantMidpointExtension.lean # Standalone Lean 4.37.1 proof of Invariant Midpoint-Extension (20/20 clean)
 │   ├── NegativeSpaceSieve24.lean      # Standalone Lean 4.37.1 proof of Mod-24 Negative-Space Sieve (14/14 clean)
-│   ├── figures/vedic_square_0_to_9.png
+│   ├── archive/                       # Formalization manifest & static tuple archive (+ ml/)
+│   ├── figures/                       # Generated charts (including vedic_square_0_to_9.png)
+│   ├── scripts/                       # Supporting dataset & figure generation scripts
 │   └── PROMPT_ACTION_LOG.md           # Session 3 chronological prompt & swarm action ledger
 ├── Mod24AnalyticBridge.lean           # Stage 2 module 1 (imports Mod24GRHCore)
 ├── Mod24ExplicitAndGaps.lean          # Stage 2 module 2 (imports Mod24AnalyticBridge)
@@ -105,7 +108,7 @@ python .\build_grh_bounded.py --workers 1 --report .\final_audit_report.txt
 
 ## Why `build_grh_bounded.py` Is the Canonical Runner
 
-Instead of duplicating `AllTheorems`' `8,805` precompiled Mathlib `v4.37.1` `.olean` files (`1.79 GB`), `build_grh_bounded.py` invokes `leanprover--lean4---v4.37.1\bin\lean.exe` directly with `LEAN_PATH` pointing read-only at all 9 precompiled package libraries under `%USERPROFILE%\AllTheorems\.lake\packages\<pkg>\.lake\build\lib\lean`, plus `grh-compact\.lake\build\lib\lean` and `%USERPROFILE%\mod24_grh_lean`.
+Instead of duplicating `AllTheorems`' `8,805` precompiled Mathlib `v4.37.1` `.olean` files (`1.79 GB`), `build_grh_bounded.py` invokes `leanprover--lean4---v4.37.1\bin\lean.exe` directly with `LEAN_PATH` pointing read-only at all 9 precompiled package libraries under `%USERPROFILE%\AllTheorems\.lake\packages\<pkg>\.lake\build\lib\lean` (falling back automatically to `grh-lean\grh-compact\.lake\packages\<pkg>\.lake\build\lib\lean` if `AllTheorems`' `Mathlib.olean` is absent), plus `grh-compact\.lake\build\lib\lean` and the repository root (`MOD24_ROOT`).
 
 ## What Lean 4 Verification Proves vs. Does Not Prove
 
