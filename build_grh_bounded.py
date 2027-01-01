@@ -1,10 +1,13 @@
-"""Memory-bounded topological Lean 4.37.1 builder for mod24_grh_lean on Windows.
+"""Memory-bounded topological Lean 4.37.1 builder for mod24_grh_lean.
+
+Supports Windows, Linux, and macOS (uses lean.exe/`;` on Windows and lean/`:` on POSIX).
 
 Stages (when --roots includes Main and Mod24GRH and --limit 0):
   1. Topological build of grh-compact/src modules using AllTheorems' read-only v4.37.1 LEAN_PATH
-     and transitive local dependency mtime propagation.
+     (or grh-lean/grh-compact/.lake/packages when AllTheorems is absent) and transitive local
+     dependency mtime propagation.
   2. Topological build of the 5 top-level mod24_grh_lean/*.lean modules into
-     <REPO_ROOT>\\<Mod>.olean.
+     <REPO_ROOT>/<Mod>.olean.
   3. Full axiom audit across all 8 Print*Axioms.lean scripts with programmatic stdout
      assertion (only subsets of {propext, Classical.choice, Quot.sound}, zero sorry warnings).
 """
@@ -27,7 +30,9 @@ if not (ALL_THEOREMS / ".lake" / "packages" / "mathlib" / ".lake" / "build" / "l
     ALL_THEOREMS = BASE
 SRC = BASE / "src"
 OUT_LIB = BASE / ".lake" / "build" / "lib" / "lean"
-LEAN_EXE = Path.home() / ".elan" / "toolchains" / "leanprover--lean4---v4.37.1" / "bin" / "lean.exe"
+ELAN_HOME = Path(os.environ.get("ELAN_HOME", Path.home() / ".elan"))
+LEAN_BIN = "lean.exe" if os.name == "nt" else "lean"
+LEAN_EXE = ELAN_HOME / "toolchains" / "leanprover--lean4---v4.37.1" / "bin" / LEAN_BIN
 
 PKG_LIBS = [
     ALL_THEOREMS / ".lake" / "packages" / p / ".lake" / "build" / "lib" / "lean"
@@ -421,17 +426,18 @@ def main() -> int:
         "--workers",
         type=int,
         default=1,
-        choices=[1, 2],
-        help="Max concurrent lean.exe workers (default 1; allowed 1 or 2)",
+        help="Max concurrent Lean workers (default 1; keep 1-2 on memory-limited machines)",
     )
     ap.add_argument("--roots", nargs="+", default=["Main", "Mod24GRH"])
     ap.add_argument("--limit", type=int, default=0, help="Stop after building at most N modules in Stage 1 (0=all)")
     ap.add_argument("--keep-going", action="store_true", help="Continue building independent modules after failures")
     ap.add_argument("--report", type=str, default="", help="Optional path to write structured build/audit report")
     args = ap.parse_args()
+    if args.workers < 1:
+        ap.error("--workers must be >= 1")
 
     env = os.environ.copy()
-    env["LEAN_PATH"] = ";".join(str(p) for p in PKG_LIBS)
+    env["LEAN_PATH"] = os.pathsep.join(str(p) for p in PKG_LIBS)
 
     compact_mods = discover_compact_modules()
     needed1, deps1, _ = build_dep_graph(compact_mods, args.roots)
