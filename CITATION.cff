@@ -27,7 +27,7 @@ abstract: >-
   modifications against upstream lsernau/grh-lean commit
   72fead102f663d5c7a407964a13dc0cf9d977207, and three standalone
   zero-dependency Lean 4.37.1 proofs: VedicSquare9x9.lean (13/13),
-  InvariantMidpointExtension.lean (20/20), and NegativeSpaceSieve24.lean (8/8).
+  InvariantMidpointExtension.lean (20/20), and NegativeSpaceSieve24.lean (14/14).
   Scope note: formal kernel checks certify only the exact encoded theorem
   statements, not external scripts, exploratory plots, or physical/geometric analogies.
 references:

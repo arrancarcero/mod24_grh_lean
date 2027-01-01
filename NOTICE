@@ -1,0 +1,47 @@
+GRH: a Lean 4 proof of the Generalized Riemann Hypothesis for Dirichlet L-functions (compact edition)
+Copyright 2026 Anthropic, PBC
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product is a rewriting of Levent Alpöge's Lean proof (see README.md). src/Statements.lean and the names and
+types of the five theorems in src/Main.lean are taken from that proof unchanged; lakefile.toml is adapted from it.
+
+This product depends on, but does not include, Lean 4 (https://github.com/leanprover/lean4) and Mathlib
+(https://github.com/leanprover-community/mathlib4), both under the Apache License, Version 2.0, and Mathlib's
+dependencies. The build tool fetches Mathlib and its dependencies from their public repositories at the revisions
+pinned in lake-manifest.json: batteries, aesop, Qq, ProofWidgets4, import-graph, LeanSearchClient and plausible
+under the Apache License, Version 2.0, and Cli (leanprover/lean4-cli) under the MIT License (Copyright (c) 2021
+mhuisi).
+
+src/Lib/General/LinearAlgebra/Base.lean restates about twenty lemma statements on matrices from Mathlib
+(copyright the Mathlib authors, Apache License, Version 2.0) for classical decidability.
+
+Some declarations, or parts of their proofs, adapt definitions, statements and proofs from Mathlib, with changes
+(copyright the Mathlib authors, Apache License, Version 2.0).
+See ATTRIBUTION.md.
+
+------------------------------------------------------------------------
+Addendum for mod24_grh_lean
+
+The upstream NOTICE text above is reproduced from
+https://github.com/lsernau/grh-lean (commit 72fead102f663d5c7a407964a13dc0cf9d977207),
+specifically grh-compact/NOTICE, so that upstream notices travel with
+patches/grh-lean_v4371_port.patch.
+
+Note on patched editions:
+- patches/grh-lean_v4371_port.patch modifies 519 files under grh-compact/
+  and 3 build-configuration files under grh/ (lakefile.toml,
+  lake-manifest.json, lean-toolchain). Upstream grh/NOTICE (readable
+  edition) carries the same Copyright 2026 Anthropic, PBC and Apache
+  License, Version 2.0 notices (omitting the grh-compact note on
+  src/Lib/General/LinearAlgebra/Base.lean).
+- New files added on top of grh-compact/ are preserved under
+  patches/new_files/grh-compact/.
+
+mod24_grh_lean additions (Lean 4.37.1 porting patch, Mod-24 bridge and
+standalone proofs, verification scaffold, and documentation) are authored
+by R_Umbrella-Skycero (https://rpubs.com/R_Umbrella-Skycero) under the
+Apache License, Version 2.0.
+
+The contents of this addendum are for informational and attribution
+purposes only and do not modify the Apache License, Version 2.0.

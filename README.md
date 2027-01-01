@@ -18,6 +18,10 @@ See [final_audit_report.txt](final_audit_report.txt) for exact per-script audit 
 ```text
 mod24_grh_lean/
 ├── README.md                          # Project overview, scope, and verification guide
+├── LICENSE                            # Apache License, Version 2.0
+├── NOTICE                             # Upstream grh-lean NOTICE + mod24_grh_lean addendum
+├── ATTRIBUTION.md                     # Upstream grh-compact Mathlib attribution table
+├── CITATION.cff                       # Machine-readable citation metadata
 ├── .gitignore                         # Excludes .olean, .lake, __pycache__, .build_v435, temp logs
 ├── lean-toolchain                     # leanprover/lean4:v4.37.1
 ├── verify.ps1                         # PowerShell 5.1 check (-CheckOnly) & full audit (-FullAudit)
@@ -111,7 +115,7 @@ Instead of duplicating `AllTheorems`' `8,805` precompiled Mathlib `v4.37.1` `.ol
 ## Attribution
 
 - **Project Lead & Mod-24 / Digital-Root Perspective:** `R_Umbrella-Skycero` ([RPubs](https://rpubs.com/R_Umbrella-Skycero)) — directed the `mod24_grh_lean` formalization layer, the accompanying `9×9` digital-root / mod-9 wheel framing (*"a new way of thinking about math"*), and the `v4.37.1` Windows port and verification scaffold.
-- **Upstream GRH Formalization (`grh-lean/`):** `https://github.com/lsernau/grh-lean` (header credit in `src/Main.lean`: *"The proof is Levent Alpöge's, with Claude"*).
+- **Upstream GRH Formalization (`grh-lean/`):** `https://github.com/lsernau/grh-lean` (commit `72fead102f663d5c7a407964a13dc0cf9d977207`, Apache-2.0, Copyright 2026 Anthropic, PBC; header credit in `src/Main.lean`: *"The proof is Levent Alpöge's, with Claude"*). Upstream notices and the Mathlib declaration attribution table are carried directly in [NOTICE](NOTICE) and [ATTRIBUTION.md](ATTRIBUTION.md) so they travel with `patches/grh-lean_v4371_port.patch`.
 
 ## Repository Notes
 
