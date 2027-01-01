@@ -11,7 +11,7 @@ Windows verification scaffold for the `mod24_grh_lean` formalization built on Le
 | Stage 2: Top-level `mod24_grh_lean/*.lean` | `5` modules | **`5 / 5`** | `4.9 MB` | Built cleanly (`Mod24AnalyticBridge`, `Mod24ExplicitAndGaps`, `Mod24PureMath`, `Mod24AndOddPerfect`, `EulerOddPerfectAndGoldbach`) |
 | Stage 3: `#print axioms` audit scripts | `8` scripts | **`86 / 86` decls** | — | `[AUDIT-OK]` (standard axioms only, `0 sorry`) |
 
-See [final_audit_report.txt](final_audit_report.txt) for exact per-script audit counts.
+See [final_audit_report.txt](final_audit_report.txt) for exact per-script audit counts, and [docs/archive/clean_room_2027-01-01/](docs/archive/clean_room_2027-01-01/README.md) for the clean-room Ubuntu 24.04 Linux rebuild logs (which caught and fixed the `instModuleRat_lib` collision in `RealConvolution.lean`, then passed `796/796` + `5/5` + `86/86` + all `47/47` standalone proofs).
 
 ## Directory Layout
 

@@ -888,14 +888,14 @@ index 3eb01e1..19a643b 100644
      he.1.2 (integrable_const 1) (g * · : N → _))) (integral_idem_mul_eq_zero (fun g ↦ log ‖(g
      ofNonempty)⁻¹.1.1 * a.map _‖) _ (⨅ w, (dilationGroup (a.map (evalInf w))).comap (.prodMap
 diff --git a/grh-compact/src/Lib/Adelic/CuspForms/RealConvolution.lean b/grh-compact/src/Lib/Adelic/CuspForms/RealConvolution.lean
-index 9019995..7e87f86 100644
+index 9019995..fbe6505 100644
 --- a/grh-compact/src/Lib/Adelic/CuspForms/RealConvolution.lean
 +++ b/grh-compact/src/Lib/Adelic/CuspForms/RealConvolution.lean
 @@ -23,6 +23,9 @@ instance : (@volume (Gf E n) _).IsMulRightInvariant := isMulRightInvariant_of_fi
  instance : (@volume (G E s) _).IsMulRightInvariant := by
    apply_rules [prod.instIsMulRightInvariant, pi.isMulRightInvariant]
  
-+local instance (priority := 2000) {K : Type*} [RCLike K] : Module ℚ K :=
++local instance (priority := 2000) instModuleRatRCLikeRealConv {K : Type*} [RCLike K] : Module ℚ K :=
 +  DivisionRing.toRatAlgebra.toModule
 +
  /-- Let V be definite, F continuous and left Γ-invariant on G, f(g) = ∫_{G_∞} F(x, g) dx, and K

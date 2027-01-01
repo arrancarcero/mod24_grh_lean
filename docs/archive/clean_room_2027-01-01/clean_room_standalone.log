@@ -1,0 +1,49 @@
+'VedicSquare9x9.dr_mul_eq_dr_mul_dr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VedicSquare9x9.dr_add_eq_dr_add_dr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VedicSquare9x9.dr_zero_absorbs_left' depends on axioms: [propext]
+'VedicSquare9x9.dr_nine_absorbs_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VedicSquare9x9.dr_mul_double_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VedicSquare9x9.dr_row_reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VedicSquare9x9.dr_interior_nine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VedicSquare9x9.dr_idem' depends on axioms: [propext]
+'VedicSquare9x9.dr_prime_void_lanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VedicSquare9x9.dr_prime_void_lanes_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VedicSquare9x9.dr_decimal_scale_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VedicSquare9x9.subshell_cap_mod9_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'VedicSquare9x9.gallium_subshell_dr_values' does not depend on any axioms
+'InvariantMidpointExtension.vedic_periodic_tile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InvariantMidpointExtension.exists_tile_coords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InvariantMidpointExtension.doubling_orbit_6' does not depend on any axioms
+'InvariantMidpointExtension.doubling_orbit_minimal_period_6' does not depend on any axioms
+'InvariantMidpointExtension.doubling_orbit_3_6' does not depend on any axioms
+'InvariantMidpointExtension.doubling_fixed_9' does not depend on any axioms
+'InvariantMidpointExtension.dr_double_injective_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InvariantMidpointExtension.dr_double_surjective_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InvariantMidpointExtension.midpoint_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InvariantMidpointExtension.midpoint_dr_period_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InvariantMidpointExtension.dr_double_pow_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InvariantMidpointExtension.midpoint_tile_period_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InvariantMidpointExtension.invariant_midpoint_extension_theorem' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'InvariantMidpointExtension.zero_eq_nine_mod9' does not depend on any axioms
+'InvariantMidpointExtension.dr_eq_zero_iff' depends on axioms: [propext]
+'InvariantMidpointExtension.dr_eq_nine_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InvariantMidpointExtension.boundary_mul_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InvariantMidpointExtension.dr_add_nine_eq_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InvariantMidpointExtension.dr_zero_add_nine' does not depend on any axioms
+'InvariantMidpointExtension.zero_beats_nine_corner' does not depend on any axioms
+'NegativeSpaceSieve24.mod24_partition_16_plus_8' does not depend on any axioms
+'NegativeSpaceSieve24.tesseract_count_match' does not depend on any axioms
+'NegativeSpaceSieve24.prime_ge_five_on_8_spokes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativeSpaceSieve24.prime_sq_mod24_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativeSpaceSieve24.spoke_avoids_mod9_void_lanes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativeSpaceSieve24.allUnitsSquareOne_24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativeSpaceSieve24.twenty_four_is_max_unit_square_mod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativeSpaceSieve24.negative_space_prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativeSpaceSieve24.units24_cube_left_inv' does not depend on any axioms
+'NegativeSpaceSieve24.units24_cube_right_inv' depends on axioms: [propext]
+'NegativeSpaceSieve24.units24_cube_mul_hom' depends on axioms: [propext]
+'NegativeSpaceSieve24.units24_cube_order_two' does not depend on any axioms
+'NegativeSpaceSieve24.cell24_eq_tesseract_plus_16cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NegativeSpaceSieve24.cell24_vertex_degree_8_edges_96' depends on axioms: [propext, Classical.choice, Quot.sound]

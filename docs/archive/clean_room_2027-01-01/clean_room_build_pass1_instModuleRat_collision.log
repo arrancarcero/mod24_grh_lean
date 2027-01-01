@@ -1,0 +1,633 @@
+[COMPACT-4.37.1] total=796 | cached=0 | to_build=796 | workers=6
+[  1/796] OK  Statements (2.6s) | 23.1 mod/min | ETA ~34m
+[  2/796] OK  Lib.General.LinearAlgebra.Base (3.5s) | 34.4 mod/min | ETA ~23m
+[  3/796] OK  Mod24GRHCore (4.1s) | 27.0 mod/min | ETA ~29m
+[  4/796] OK  Lib.ClassField.Places.GaloisDefs (3.8s) | 32.9 mod/min | ETA ~24m
+[  5/796] OK  Lib.General.Algebra.AdicRingHomExt (4.9s) | 35.8 mod/min | ETA ~22m
+[  6/796] OK  Lib.Cohomology.Etale.Defs (6.1s) | 37.7 mod/min | ETA ~21m
+[  7/796] OK  Lib.Adelic.Adeles.CoprimeValuation (9.1s) | 33.2 mod/min | ETA ~24m
+[  8/796] OK  Lib.ClassField.GaloisCohomology.ContinuousCocycles (12.1s) | 30.8 mod/min | ETA ~26m
+[  9/796] OK  Lib.General.Geometry.ReducedClosure (8.4s) | 32.3 mod/min | ETA ~24m
+[ 10/796] OK  Lib.General.Groups.ValuationPair (8.3s) | 33.6 mod/min | ETA ~23m
+[ 11/796] OK  Lib.General.LinearAlgebra.SubmersionZero (2.7s) | 36.2 mod/min | ETA ~22m
+[ 12/796] OK  Lib.General.Algebra.SuccessiveApprox (3.5s) | 35.6 mod/min | ETA ~22m
+[ 13/796] OK  Lib.Cohomology.Etale.TestCohomology (3.0s) | 36.6 mod/min | ETA ~21m
+[ 14/796] OK  Lib.General.NumberTheory.Embeddings (2.6s) | 36.8 mod/min | ETA ~21m
+[ 15/796] OK  Lib.General.LinearAlgebra.PartialDerivComm (11.1s) | 37.9 mod/min | ETA ~21m
+[ 16/796] OK  Lib.PadicHodge.Crystalline.NonUnitalUnits (3.0s) | 39.4 mod/min | ETA ~20m
+[ 17/796] OK  Lib.ClassField.GaloisCohomology.CyclicClass (4.4s) | 37.4 mod/min | ETA ~21m
+[ 18/796] OK  Lib.General.LinearAlgebra.ExtendColumns (4.3s) | 37.7 mod/min | ETA ~21m
+[ 19/796] OK  Lib.General.LinearAlgebra.ValuedMatrix (3.1s) | 37.6 mod/min | ETA ~21m
+[ 20/796] OK  Lib.Weil.Construction.SubmoduleNormedSpace (2.5s) | 38.6 mod/min | ETA ~20m
+[ 21/796] OK  Lib.General.Geometry.PointFunctions (7.8s) | 40.0 mod/min | ETA ~19m
+[ 22/796] OK  Lib.General.LinearAlgebra.CommonEigenvectors (4.7s) | 37.7 mod/min | ETA ~21m
+[ 23/796] OK  Lib.Adelic.Hecke.HeckeBasic (3.9s) | 39.0 mod/min | ETA ~20m
+[ 24/796] OK  Lib.Cohomology.Etale.TestRings (4.3s) | 40.7 mod/min | ETA ~19m
+[ 25/796] OK  Lib.General.Analysis.OstrowskiTaussky (30.0s) | 40.9 mod/min | ETA ~19m
+[ 26/796] OK  Lib.General.Measure.SubgroupIntegral (3.5s) | 40.5 mod/min | ETA ~19m
+[ 27/796] OK  Lib.Cohomology.Etale.Functoriality (24.2s) | 38.5 mod/min | ETA ~20m
+[ 28/796] OK  Lib.General.Analysis.ZpowSum (35.1s) | 39.6 mod/min | ETA ~19m
+[ 29/796] OK  Lib.Weil.DualPair.Kronecker (8.9s) | 39.3 mod/min | ETA ~20m
+[ 30/796] OK  Lib.General.Algebra.RingActions (8.2s) | 35.8 mod/min | ETA ~21m
+[ 31/796] OK  New.Selmer.RibetCramer (16.9s) | 35.6 mod/min | ETA ~22m
+[ 32/796] OK  Lib.GaloisRep.Pseudocharacter.SemisimpleReps (16.2s) | 35.1 mod/min | ETA ~22m
+[ 33/796] OK  Lib.Shimura.ThetaModuli.CutOutIdeals (12.1s) | 35.1 mod/min | ETA ~22m
+[ 34/796] OK  Lib.General.Algebra.MultivariateHensel (4.6s) | 35.9 mod/min | ETA ~21m
+[ 35/796] OK  Lib.Cohomology.Etale.TestEnvelope (8.0s) | 36.0 mod/min | ETA ~21m
+[ 36/796] OK  Lib.ClassField.Places.LocalDefs (2.7s) | 36.5 mod/min | ETA ~21m
+[ 37/796] OK  Lib.General.Geometry.ProjectiveSpace (23.5s) | 36.9 mod/min | ETA ~21m
+[ 38/796] OK  Lib.Adelic.Adeles.AdeleTopology (6.8s) | 37.1 mod/min | ETA ~20m
+[ 39/796] OK  Lib.General.NumberTheory.ProcyclicImage (3.0s) | 37.0 mod/min | ETA ~20m
+[ 40/796] OK  Lib.General.Combinatorics.Average (6.8s) | 36.9 mod/min | ETA ~20m
+[ 41/796] OK  Lib.General.LinearAlgebra.HaarUnique (6.5s) | 37.5 mod/min | ETA ~20m
+[ 42/796] OK  Lib.General.LinearAlgebra.SmoothMatrices (25.9s) | 36.9 mod/min | ETA ~20m
+[ 43/796] OK  Lib.General.Geometry.LocalTerms (3.1s) | 37.5 mod/min | ETA ~20m
+[ 44/796] OK  Lib.Adelic.Hecke.ClassMean (9.7s) | 37.1 mod/min | ETA ~20m
+[ 45/796] OK  Lib.General.Algebra.TangentNakayama (5.1s) | 36.6 mod/min | ETA ~21m
+[ 46/796] OK  Lib.General.LinearAlgebra.AdelicRingDefs (4.6s) | 36.4 mod/min | ETA ~21m
+[ 47/796] OK  Lib.General.NumberTheory.QuadField (5.8s) | 35.4 mod/min | ETA ~21m
+[ 48/796] OK  Lib.Cohomology.Hodge.WitnessCocycles (17.2s) | 35.0 mod/min | ETA ~21m
+[ 49/796] OK  Lib.ClassField.Places.ProfiniteGalois (4.7s) | 34.9 mod/min | ETA ~21m
+[ 50/796] OK  Lib.General.Groups.RatModInt (2.9s) | 35.3 mod/min | ETA ~21m
+[ 51/796] OK  Lib.Adelic.Adeles.AdditiveCharDefs (6.2s) | 33.5 mod/min | ETA ~22m
+[ 52/796] OK  Lib.General.Geometry.TensorPowers (7.5s) | 34.0 mod/min | ETA ~22m
+[ 53/796] OK  Lib.Adelic.Adeles.AdeleIdempotent (2.8s) | 33.8 mod/min | ETA ~22m
+[ 54/796] OK  Lib.General.NumberTheory.ClassNumberBound (4.1s) | 33.8 mod/min | ETA ~22m
+[ 55/796] OK  Lib.General.Groups.VirtualCharacters (3.6s) | 33.8 mod/min | ETA ~22m
+[ 56/796] OK  Lib.GaloisRep.Pseudocharacter.FibreSum (26.5s) | 32.9 mod/min | ETA ~23m
+[ 57/796] OK  Lib.General.LinearAlgebra.HuaIntegral (9.2s) | 32.6 mod/min | ETA ~23m
+[ 58/796] OK  Lib.General.Groups.CompactMean (3.3s) | 32.1 mod/min | ETA ~23m
+[ 59/796] OK  Lib.Adelic.QuotientMeasure.Packing (47.7s) | 31.9 mod/min | ETA ~23m
+[ 60/796] OK  New.TwistedHecke.InterlacingCone (12.8s) | 31.3 mod/min | ETA ~24m
+[ 61/796] OK  Lib.Weil.GaussSum.LocalHomUnit (4.9s) | 31.6 mod/min | ETA ~23m
+[ 62/796] OK  Lib.General.LinearAlgebra.ColumnLattices (8.4s) | 31.9 mod/min | ETA ~23m
+[ 63/796] OK  Lib.Weil.Construction.Model (20.4s) | 32.0 mod/min | ETA ~23m
+[ 64/796] OK  Lib.General.NumberTheory.QuadFieldSplitting (6.7s) | 31.5 mod/min | ETA ~23m
+[ 65/796] OK  Lib.ClassField.Places.CyclotomicCharacter (6.8s) | 31.6 mod/min | ETA ~23m
+[ 66/796] OK  Lib.PadicHodge.PeriodRings.CpIntegers (6.0s) | 31.9 mod/min | ETA ~23m
+[ 67/796] OK  Lib.Shimura.AbelianScheme.KernelRing (5.9s) | 30.9 mod/min | ETA ~24m
+[ 68/796] OK  Lib.Adelic.Unitary.SpaceDefs (8.8s) | 30.8 mod/min | ETA ~24m
+[ 69/796] OK  Lib.ClassField.HeckeL.EulerProduct (5.9s) | 30.5 mod/min | ETA ~24m
+[ 70/796] OK  Lib.ClassField.GaloisCohomology.DiscreteUnits (17.5s) | 30.1 mod/min | ETA ~24m
+[ 71/796] OK  Lib.Shimura.Uniformisation.Frames (3.8s) | 30.5 mod/min | ETA ~24m
+[ 72/796] OK  Lib.General.Algebra.SumOverUnits (2.1s) | 30.5 mod/min | ETA ~24m
+[ 73/796] OK  Lib.General.Algebra.CechDescent (26.6s) | 30.8 mod/min | ETA ~24m
+[ 74/796] OK  Lib.General.Groups.CentralProjections (5.4s) | 30.6 mod/min | ETA ~24m
+[ 75/796] OK  Lib.DiscreteSeries.Haar.UnitaryNorm (4.0s) | 30.9 mod/min | ETA ~23m
+[ 76/796] OK  Lib.GaloisRep.Hilbert90.TameDescent (13.3s) | 31.3 mod/min | ETA ~23m
+[ 77/796] OK  New.Exchange.TriangleNorms (6.1s) | 31.1 mod/min | ETA ~23m
+[ 78/796] OK  Lib.General.Measure.HaarModulus (7.9s) | 30.5 mod/min | ETA ~24m
+[ 79/796] OK  Lib.Weil.Construction.WeilOperators (5.6s) | 30.7 mod/min | ETA ~23m
+[ 80/796] OK  Lib.Adelic.Witt.FrameAction (9.9s) | 31.0 mod/min | ETA ~23m
+[ 81/796] OK  Lib.ClassField.Places.Places (5.5s) | 30.4 mod/min | ETA ~23m
+[ 82/796] OK  Lib.General.Algebra.ZerosCostDegree (15.0s) | 30.7 mod/min | ETA ~23m
+[ 83/796] OK  Lib.PadicHodge.PeriodRings.Ainf (7.5s) | 30.6 mod/min | ETA ~23m
+[ 84/796] OK  Lib.Adelic.Unitary.SpaceGram (3.4s) | 30.4 mod/min | ETA ~23m
+[ 85/796] OK  Lib.Adelic.Adeles.LocalComponents (6.2s) | 30.6 mod/min | ETA ~23m
+[ 86/796] OK  Lib.General.Geometry.ConstantFunctions (10.7s) | 30.3 mod/min | ETA ~23m
+[ 87/796] OK  Lib.ClassField.HeckeCharacter.CharacterDefs (4.1s) | 30.6 mod/min | ETA ~23m
+[ 88/796] OK  Lib.Adelic.Adeles.AdelicAbs (5.0s) | 30.9 mod/min | ETA ~23m
+[ 89/796] OK  Lib.Analytic.Landau.PolarLandau (17.5s) | 31.2 mod/min | ETA ~23m
+[ 90/796] OK  Lib.General.NumberTheory.ZeroSymmetry (2.7s) | 31.1 mod/min | ETA ~23m
+[ 91/796] OK  Lib.General.Groups.ArtinDefs (5.2s) | 31.1 mod/min | ETA ~23m
+[ 92/796] OK  Lib.ClassField.GaloisCohomology.CupProduct (5.1s) | 31.4 mod/min | ETA ~22m
+[ 93/796] OK  Lib.Cohomology.Etale.FilteredColimits (4.7s) | 31.3 mod/min | ETA ~22m
+[ 94/796] OK  Lib.General.Algebra.DisjointUnions (3.0s) | 31.6 mod/min | ETA ~22m
+[ 95/796] OK  Lib.DiscreteSeries.Haar.SkewCoordinates (3.7s) | 31.3 mod/min | ETA ~22m
+[ 96/796] OK  Lib.Weil.Fock.FockVacuum (3.9s) | 31.6 mod/min | ETA ~22m
+[ 97/796] OK  Lib.General.Groups.IrreducibleCharacters (9.6s) | 31.4 mod/min | ETA ~22m
+[ 98/796] OK  Lib.General.Algebra.GeneralisedIndex (3.0s) | 31.2 mod/min | ETA ~22m
+[ 99/796] OK  Lib.Adelic.Cartan.ProjectiveModules (21.4s) | 30.9 mod/min | ETA ~23m
+[100/796] OK  Lib.Weil.Construction.OrthogonalSum (4.9s) | 31.0 mod/min | ETA ~22m
+[101/796] OK  Lib.GaloisRep.Hilbert90.UnitaryHilbert90 (11.1s) | 31.3 mod/min | ETA ~22m
+[102/796] OK  Lib.DiscreteSeries.Bruhat.EichlerMaps (4.3s) | 31.2 mod/min | ETA ~22m
+[103/796] OK  Lib.General.Topology.LocalDefs (4.5s) | 30.8 mod/min | ETA ~23m
+[104/796] OK  Lib.General.Algebra.FittingDuality (9.2s) | 30.8 mod/min | ETA ~22m
+[105/796] OK  New.Core.ModuleIndex (3.7s) | 30.8 mod/min | ETA ~22m
+[106/796] OK  Lib.DiscreteSeries.Bruhat.FloorGroups (11.7s) | 31.0 mod/min | ETA ~22m
+[107/796] OK  Lib.PadicComparison.Crystalline.CrystallineTests (3.1s) | 30.8 mod/min | ETA ~22m
+[108/796] OK  New.TwistedHecke.TwistingData (10.1s) | 30.2 mod/min | ETA ~23m
+[109/796] OK  Lib.GLn.SchurModule.Nabla (12.0s) | 30.4 mod/min | ETA ~23m
+[110/796] OK  Lib.PadicHodge.PeriodRings.ThetaKernel (6.9s) | 30.7 mod/min | ETA ~22m
+[111/796] OK  Lib.General.LinearAlgebra.ElementOfMatrix (2.1s) | 30.7 mod/min | ETA ~22m
+[112/796] OK  Lib.Weil.Construction.GaussSumSign (3.4s) | 30.8 mod/min | ETA ~22m
+[113/796] OK  Lib.Analytic.PolyaVinogradov.PolyaVinogradov (7.8s) | 30.0 mod/min | ETA ~23m
+[114/796] OK  Lib.Adelic.Unitary.CongruenceLevel (17.0s) | 29.4 mod/min | ETA ~23m
+[115/796] OK  Lib.Cyclotomic.Voronoi.StickelbergerInteger (11.4s) | 29.1 mod/min | ETA ~23m
+[116/796] OK  Lib.ClassField.Places.LocalFrobenius (6.1s) | 29.2 mod/min | ETA ~23m
+[117/796] OK  Lib.Cohomology.Etale.BijectiveComparisons (6.7s) | 28.6 mod/min | ETA ~24m
+[118/796] OK  Lib.DiscreteSeries.Haar.LogDerivative (4.3s) | 28.4 mod/min | ETA ~24m
+[119/796] OK  Lib.ClassField.GreenbergWiles.ExtendCharacter (17.0s) | 28.1 mod/min | ETA ~24m
+[120/796] OK  Lib.Weil.Fock.FockAction (9.0s) | 27.3 mod/min | ETA ~25m
+[121/796] OK  Lib.Adelic.Adeles.IdeleHilbert90 (83.2s) | 27.4 mod/min | ETA ~25m
+[122/796] OK  Lib.LocalGL.Green.MackeyFormula (24.6s) | 26.7 mod/min | ETA ~25m
+[123/796] OK  Lib.General.NumberTheory.LocalProduct (4.6s) | 26.5 mod/min | ETA ~25m
+[124/796] OK  Lib.General.Measure.Place (15.2s) | 26.5 mod/min | ETA ~25m
+[125/796] OK  Lib.GaloisRep.BaseChange.OrbitClassSum (19.5s) | 26.5 mod/min | ETA ~25m
+[126/796] OK  Lib.DiscreteSeries.CuspKernel.CircleMean (214.7s) | 26.7 mod/min | ETA ~25m
+[127/796] OK  Lib.Adelic.Poincare.BesselSubgroup (5.2s) | 26.7 mod/min | ETA ~25m
+[128/796] OK  Lib.GLn.SchurModule.Bordering (8.4s) | 26.1 mod/min | ETA ~26m
+[129/796] OK  Lib.General.NumberTheory.StableLattice (18.6s) | 26.0 mod/min | ETA ~26m
+[130/796] OK  Lib.PadicComparison.Descent.ReductionModP (8.6s) | 25.8 mod/min | ETA ~26m
+[131/796] OK  New.TwistedHecke.DeepFormCost (20.2s) | 25.9 mod/min | ETA ~26m
+[132/796] OK  New.RealPlace.Size (21.4s) | 26.0 mod/min | ETA ~26m
+[133/796] OK  Lib.General.Algebra.InertResidue (4.8s) | 26.0 mod/min | ETA ~26m
+[134/796] OK  Lib.General.Groups.CyclicSubrep (4.4s) | 26.0 mod/min | ETA ~25m
+[135/796] OK  Lib.PadicHodge.PeriodRings.AmaxStructure (16.4s) | 25.8 mod/min | ETA ~26m
+[136/796] OK  Lib.ClassField.Places.LocalExtension (7.0s) | 25.9 mod/min | ETA ~26m
+[137/796] OK  Lib.General.NumberTheory.UpsilonValues (9.2s) | 26.0 mod/min | ETA ~25m
+[138/796] OK  Lib.Cohomology.Etale.Partitions (7.7s) | 25.6 mod/min | ETA ~26m
+[139/796] OK  Lib.Cohomology.Etale.AcyclicTests (14.1s) | 25.4 mod/min | ETA ~26m
+[140/796] OK  Lib.Cohomology.Hodge.CupProduct (15.8s) | 25.3 mod/min | ETA ~26m
+[141/796] OK  Lib.Adelic.QuotientMeasure.PeriodicMean (2.8s) | 25.2 mod/min | ETA ~26m
+[142/796] OK  Lib.LocalGL.Green.InductionMean (13.7s) | 25.0 mod/min | ETA ~26m
+[143/796] OK  Lib.Adelic.QuotientMeasure.Unimodular (6.9s) | 25.1 mod/min | ETA ~26m
+[144/796] OK  Lib.GLn.SchurModule.Interlacing (20.2s) | 23.8 mod/min | ETA ~27m
+[145/796] OK  Lib.DiscreteSeries.Bruhat.BigCell (25.4s) | 23.7 mod/min | ETA ~27m
+[146/796] OK  Lib.General.Algebra.TensorCohomology (9.2s) | 23.3 mod/min | ETA ~28m
+[147/796] OK  Lib.Cohomology.ProperBaseChange.KummerLine (19.3s) | 23.1 mod/min | ETA ~28m
+[148/796] OK  Lib.LocalGL.Iwahori.IwahoriConjugation (9.0s) | 22.7 mod/min | ETA ~29m
+[149/796] OK  Lib.PadicHodge.PeriodRings.BdRPlus (6.1s) | 22.5 mod/min | ETA ~29m
+[150/796] OK  New.TwistedHecke.ClassMeans (23.7s) | 22.5 mod/min | ETA ~29m
+[151/796] OK  Lib.ClassField.Places.UnramifiedCharacters (4.7s) | 22.6 mod/min | ETA ~29m
+[152/796] OK  Lib.Cohomology.Etale.ClosedClasses (2.3s) | 22.7 mod/min | ETA ~28m
+[153/796] OK  Lib.Cohomology.Etale.Relations (4.0s) | 22.6 mod/min | ETA ~28m
+[154/796] OK  Lib.Cohomology.Etale.ContinuityAtlas (6.7s) | 22.6 mod/min | ETA ~28m
+[155/796] OK  Lib.LocalGL.Green.CuspidalFunction (9.7s) | 22.4 mod/min | ETA ~29m
+[156/796] OK  Lib.General.Analysis.FundamentalDomain (6.6s) | 22.2 mod/min | ETA ~29m
+[157/796] OK  Lib.DiscreteSeries.Haar.CompactDualMeasure (98.7s) | 22.3 mod/min | ETA ~29m
+[158/796] OK  Lib.Adelic.Poincare.MiddleGroupEmbedding (7.9s) | 22.0 mod/min | ETA ~29m
+[159/796] OK  Lib.Adelic.QuotientMeasure.IwasawaIntegration (28.9s) | 21.8 mod/min | ETA ~29m
+[160/796] OK  Lib.General.Analysis.HolomorphicIntegral (391.0s) | 21.4 mod/min | ETA ~30m
+[161/796] OK  New.Filling.EichlerFlag (19.0s) | 21.5 mod/min | ETA ~30m
+[162/796] OK  New.RealPlace.LevelGauge (11.4s) | 21.6 mod/min | ETA ~29m
+[163/796] OK  Lib.PadicHodge.PeriodRings.BdR (16.1s) | 21.0 mod/min | ETA ~30m
+[164/796] OK  Lib.Cohomology.ProperBaseChange.SubringSplitting (17.9s) | 21.1 mod/min | ETA ~30m
+[165/796] OK  Lib.Analytic.DirichletTheta.MellinTheta (165.8s) | 21.1 mod/min | ETA ~30m
+[166/796] OK  Lib.ClassField.GaloisCohomology.SylowReduction (7.0s) | 21.1 mod/min | ETA ~30m
+[167/796] OK  Lib.General.Geometry.OpenSubfunctors (4.6s) | 21.2 mod/min | ETA ~30m
+[168/796] OK  Lib.ClassField.Places.PadicDecomposition (8.8s) | 21.2 mod/min | ETA ~30m
+[169/796] OK  New.TwistedHecke.RootLemma (26.8s) | 21.3 mod/min | ETA ~29m
+[170/796] OK  Lib.Cohomology.Etale.RelativeChains (7.5s) | 21.3 mod/min | ETA ~29m
+[171/796] OK  Lib.LocalGL.Green.FrobeniusOrbits (7.5s) | 21.3 mod/min | ETA ~29m
+[172/796] OK  Lib.Adelic.Adeles.RationalPoints (6.3s) | 21.4 mod/min | ETA ~29m
+[173/796] OK  Lib.Cohomology.Etale.ConnectedComponents (15.6s) | 21.2 mod/min | ETA ~29m
+[174/796] OK  Lib.Adelic.QuotientMeasure.CocompactIntegrable (7.7s) | 21.3 mod/min | ETA ~29m
+[175/796] OK  Lib.DiscreteSeries.FlenstedJensen.RepresentationDefs (12.7s) | 21.3 mod/min | ETA ~29m
+[176/796] OK  Lib.DiscreteSeries.Haar.HaarColumnChart (20.5s) | 21.0 mod/min | ETA ~30m
+[177/796] OK  Lib.GLn.SchurModule.MinorBasis (82.2s) | 21.1 mod/min | ETA ~29m
+[178/796] OK  New.RealPlace.FlatCharts (13.3s) | 21.1 mod/min | ETA ~29m
+[179/796] OK  Lib.PadicHodge.Crystalline.Defs (7.6s) | 21.1 mod/min | ETA ~29m
+[180/796] OK  Lib.Shimura.Uniformisation.LieExponential (21.5s) | 21.1 mod/min | ETA ~29m
+[181/796] OK  Lib.ClassField.Places.FrobeniusOnRoots (3.1s) | 21.1 mod/min | ETA ~29m
+[182/796] OK  Lib.Weil.Fock.FockTensor (24.5s) | 21.2 mod/min | ETA ~29m
+[183/796] OK  New.Endgame.PrimeError (298.1s) | 21.3 mod/min | ETA ~29m
+[184/796] OK  Lib.ClassField.Places.TameInertia (6.5s) | 21.4 mod/min | ETA ~29m
+[185/796] OK  Lib.Adelic.Adeles.AdditiveCharBasic (4.1s) | 21.3 mod/min | ETA ~29m
+[186/796] OK  Lib.LocalGL.Green.CuspidalSupport (7.5s) | 21.4 mod/min | ETA ~29m
+[187/796] OK  Lib.Adelic.Adeles.AdelicModulus (4.5s) | 21.4 mod/min | ETA ~29m
+[188/796] OK  Lib.Cohomology.Etale.GluingWithSupports (11.2s) | 21.5 mod/min | ETA ~28m
+[189/796] OK  Lib.Analytic.Primes.AuxiliaryPrimes (23.2s) | 21.5 mod/min | ETA ~28m
+[190/796] OK  Lib.ClassField.Places.AdeleNorm (6.2s) | 21.6 mod/min | ETA ~28m
+[191/796] OK  New.TwistedHecke.FrobeniusFactors (18.7s) | 21.5 mod/min | ETA ~28m
+[192/796] OK  Lib.ClassField.GaloisCohomology.CyclicNorm (30.4s) | 21.5 mod/min | ETA ~28m
+[193/796] OK  Lib.DiscreteSeries.Haar.SphereFibreIntegral (7.6s) | 21.4 mod/min | ETA ~28m
+[194/796] OK  Lib.DiscreteSeries.Rigidity.CasimirBound (15.4s) | 21.5 mod/min | ETA ~28m
+[195/796] OK  New.RealPlace.FloorKernels (4.3s) | 21.5 mod/min | ETA ~28m
+[196/796] OK  Lib.DiscreteSeries.Theta.OscillatorDefs (20.1s) | 21.4 mod/min | ETA ~28m
+[197/796] OK  Lib.Shimura.ComplexTheta.CanonicalMultiplier (10.5s) | 21.4 mod/min | ETA ~28m
+[198/796] OK  Lib.GLn.SchurModule.SchurMatrix (17.4s) | 21.5 mod/min | ETA ~28m
+[199/796] OK  Lib.ClassField.Places.DecompositionLocal (9.3s) | 21.4 mod/min | ETA ~28m
+[200/796] OK  Lib.ClassField.Places.CyclotomicRamification (2.5s) | 21.4 mod/min | ETA ~28m
+[201/796] OK  Lib.Cohomology.ProperBaseChange.ValuativeDensity (37.8s) | 21.4 mod/min | ETA ~28m
+[202/796] OK  Lib.Adelic.Adeles.AdeleSelfDual (4.1s) | 21.5 mod/min | ETA ~28m
+[203/796] OK  New.Data.Different (12.2s) | 21.5 mod/min | ETA ~28m
+[204/796] OK  Lib.Shimura.IntegralModel.GroupBaseChange (5.2s) | 21.5 mod/min | ETA ~27m
+[205/796] OK  Lib.LocalGL.Green.CuspidalAtScalars (8.0s) | 21.5 mod/min | ETA ~28m
+[206/796] OK  Lib.Weil.Fock.MixedFockModel (19.7s) | 21.6 mod/min | ETA ~27m
+[207/796] OK  Lib.DiscreteSeries.FlenstedJensen.RightDerivatives (48.8s) | 21.6 mod/min | ETA ~27m
+[208/796] OK  Lib.Weil.Unramified.HeckeGL (8.4s) | 21.5 mod/min | ETA ~27m
+[209/796] OK  Lib.Adelic.Witt.SpaceOperations (15.6s) | 21.6 mod/min | ETA ~27m
+[210/796] OK  Lib.Shimura.ComplexTheta.ThetaDimension (37.8s) | 21.6 mod/min | ETA ~27m
+[211/796] OK  Lib.General.Geometry.EtaleCharts (9.5s) | 21.7 mod/min | ETA ~27m
+[212/796] OK  Lib.Adelic.Adeles.NormAbsValue (2.9s) | 21.8 mod/min | ETA ~27m
+[213/796] OK  Lib.ClassField.HeckeCharacter.CharacterLevels (4.0s) | 21.8 mod/min | ETA ~27m
+[214/796] OK  Lib.Shimura.Uniformisation.ModuliPoint (3.4s) | 21.8 mod/min | ETA ~27m
+[215/796] OK  Lib.Analytic.QuadraticTwist.ZeroFreeTwist (15.4s) | 21.9 mod/min | ETA ~27m
+[216/796] OK  Lib.GaloisRep.BaseChange.BaseChangePlaces (8.5s) | 21.9 mod/min | ETA ~26m
+[217/796] OK  Lib.GLn.SchurModule.RationalRep (3.0s) | 22.0 mod/min | ETA ~26m
+[218/796] OK  Lib.DiscreteSeries.Rigidity.HighestVectors (9.4s) | 22.1 mod/min | ETA ~26m
+[219/796] OK  New.RealPlace.WeightPlancherel (16.8s) | 21.9 mod/min | ETA ~26m
+[220/796] OK  Lib.ClassField.HeckeL.IdelicThetaSum (32.4s) | 22.0 mod/min | ETA ~26m
+[221/796] OK  Lib.PadicHodge.TateSen.NearOne (13.9s) | 21.9 mod/min | ETA ~26m
+[222/796] OK  Lib.Cohomology.Etale.ProperFunctors (13.7s) | 22.0 mod/min | ETA ~26m
+[223/796] OK  Lib.Adelic.Adeles.MatrixApprox (4.8s) | 22.1 mod/min | ETA ~26m
+[224/796] OK  Lib.ClassField.LocalDuality.RealPlaceSymbols (16.2s) | 22.2 mod/min | ETA ~26m
+[225/796] OK  Lib.Weil.Construction.AdelicHeisenberg (2.8s) | 22.2 mod/min | ETA ~26m
+[226/796] OK  Lib.Shimura.AbelianScheme.TangentCoords (11.4s) | 22.0 mod/min | ETA ~26m
+[227/796] OK  Lib.LocalGL.Green.CuspidalInnerProduct (10.3s) | 22.0 mod/min | ETA ~26m
+[228/796] OK  Lib.Shimura.ThetaGroup.SectionLifts (12.7s) | 22.1 mod/min | ETA ~26m
+[229/796] OK  Lib.PadicComparison.Descent.TestCover (19.4s) | 22.2 mod/min | ETA ~26m
+[230/796] OK  Lib.DiscreteSeries.Haar.HaarMass (4.8s) | 22.1 mod/min | ETA ~26m
+[231/796] OK  Lib.Adelic.Adeles.OneSidedPoisson (30.7s) | 21.8 mod/min | ETA ~26m
+[232/796] OK  New.TwistedHecke.Counting (19.2s) | 21.9 mod/min | ETA ~26m
+[233/796] OK  Lib.PadicComparison.Completion.RootSystems (45.2s) | 22.0 mod/min | ETA ~26m
+[234/796] OK  Lib.Weil.MixedModel.RapidSections (20.7s) | 22.0 mod/min | ETA ~26m
+[235/796] OK  Lib.General.LinearAlgebra.PartnerAlgebra (6.2s) | 22.0 mod/min | ETA ~26m
+[236/796] OK  Lib.Cohomology.PointClass.LocusEquations (8.2s) | 21.8 mod/min | ETA ~26m
+[237/796] OK  Lib.Weil.Fock.FockHarmonicCoeff (32.8s) | 21.8 mod/min | ETA ~26m
+[238/796] OK  Lib.Adelic.Reduction.MinkowskiSecond (17.8s) | 21.9 mod/min | ETA ~26m
+[239/796] OK  Lib.CM.Sigma.SigmaFunction (16.8s) | 21.9 mod/min | ETA ~25m
+[240/796] OK  Lib.Cohomology.Hodge.HodgeSite (20.8s) | 21.8 mod/min | ETA ~25m
+[241/796] OK  Lib.GLn.SchurModule.Hook (12.2s) | 21.7 mod/min | ETA ~26m
+[242/796] OK  New.Endgame.OneSidedCriterion (15.2s) | 21.8 mod/min | ETA ~25m
+[243/796] OK  Lib.PadicHodge.TateSen.DeRhamFiltration (4.4s) | 21.8 mod/min | ETA ~25m
+[244/796] OK  Lib.DiscreteSeries.Theta.FischerDecomposition (10.5s) | 21.8 mod/min | ETA ~25m
+[245/796] OK  Lib.DiscreteSeries.Rigidity.CasimirGrowth (24.7s) | 21.7 mod/min | ETA ~25m
+[246/796] OK  Lib.ClassField.HeckeCharacter.CharacterConjugates (29.0s) | 21.7 mod/min | ETA ~25m
+[247/796] OK  Lib.Weil.Construction.FiniteHeisenberg (3.5s) | 21.7 mod/min | ETA ~25m
+[248/796] OK  Lib.Cohomology.ProperBaseChange.ProperBaseChange (20.3s) | 21.7 mod/min | ETA ~25m
+[249/796] OK  Lib.ClassField.Local.ArtinMapAtPlace (16.8s) | 21.7 mod/min | ETA ~25m
+[250/796] OK  Lib.Shimura.Uniformisation.HolomorphicFamily (12.6s) | 21.7 mod/min | ETA ~25m
+[251/796] OK  Lib.LocalGL.Green.GreenTau (15.4s) | 21.6 mod/min | ETA ~25m
+[252/796] OK  Lib.PadicComparison.Descent.VDescent (18.3s) | 21.4 mod/min | ETA ~25m
+[253/796] OK  Lib.General.LinearAlgebra.ExpSurjective (8.1s) | 21.5 mod/min | ETA ~25m
+[254/796] OK  Lib.PadicComparison.Crystalline.TestGenericFibre (9.0s) | 21.3 mod/min | ETA ~25m
+[255/796] OK  Lib.DiscreteSeries.Haar.RegularRepL2 (31.0s) | 21.2 mod/min | ETA ~26m
+[256/796] OK  New.TwistedHecke.ElementaryDivisors (18.5s) | 21.2 mod/min | ETA ~25m
+[257/796] OK  Lib.DiscreteSeries.Bessel.UnipotentCoords (36.3s) | 21.3 mod/min | ETA ~25m
+[258/796] OK  Lib.Cohomology.WoodsHole.IsolatedCoincidences (6.7s) | 21.2 mod/min | ETA ~25m
+[259/796] OK  Lib.Adelic.Reduction.MahlerForms (6.1s) | 21.3 mod/min | ETA ~25m
+[260/796] OK  Lib.Adelic.Unitary.SpaceBasic (9.0s) | 21.1 mod/min | ETA ~25m
+[261/796] OK  Lib.Adelic.Landherr.WeakApprox (16.0s) | 21.2 mod/min | ETA ~25m
+[262/796] OK  Lib.ClassField.HeckeL.HeckeContinuation (79.0s) | 21.0 mod/min | ETA ~25m
+[263/796] OK  Lib.CM.Sigma.CurveTheta (21.5s) | 21.0 mod/min | ETA ~25m
+[264/796] OK  Lib.PadicHodge.PeriodRings.FundamentalKernel (4.9s) | 20.9 mod/min | ETA ~25m
+[265/796] OK  Lib.Shimura.GoodReduction.ThetaOrthogonality (24.3s) | 20.8 mod/min | ETA ~25m
+[266/796] OK  Lib.GLn.SchurModule.Gram (19.7s) | 20.8 mod/min | ETA ~26m
+[267/796] OK  Lib.Cohomology.Duality.Contraction (34.3s) | 20.7 mod/min | ETA ~26m
+[268/796] OK  Lib.Weil.Construction.FiniteVacuum (5.6s) | 20.8 mod/min | ETA ~25m
+[269/796] OK  Lib.General.Geometry.ProperSchemes (2.9s) | 20.8 mod/min | ETA ~25m
+[270/796] OK  Lib.ClassField.Places.SelmerDefs (2.6s) | 20.9 mod/min | ETA ~25m
+[271/796] OK  Lib.PadicHodge.WachKisin.HodgeFrame (22.3s) | 20.9 mod/min | ETA ~25m
+[272/796] OK  Lib.General.Algebra.FaithfulChar (3.0s) | 20.9 mod/min | ETA ~25m
+[273/796] OK  Lib.DiscreteSeries.Theta.JointHarmonicUnique (18.9s) | 20.9 mod/min | ETA ~25m
+[274/796] OK  Lib.GaloisRep.LocalGlobal.TameExponent (5.3s) | 21.0 mod/min | ETA ~25m
+[275/796] OK  Lib.General.Geometry.SeparatingPoints (6.3s) | 21.1 mod/min | ETA ~25m
+[276/796] OK  Lib.Adelic.Witt.MaximalCompact (2.2s) | 21.1 mod/min | ETA ~25m
+[277/796] OK  Lib.DiscreteSeries.Holomorphic.MinorEquivariance (7.0s) | 21.1 mod/min | ETA ~25m
+[278/796] OK  Lib.DiscreteSeries.Character.LaurentAlternants (10.1s) | 21.1 mod/min | ETA ~25m
+[279/796] OK  Lib.DiscreteSeries.Rigidity.AnalyticVectors (12.3s) | 21.0 mod/min | ETA ~25m
+[280/796] OK  Lib.Weil.GaussSum.ShearInvariance (81.2s) | 21.1 mod/min | ETA ~24m
+[281/796] OK  Lib.DiscreteSeries.CuspKernel.BumpConvolution (6.1s) | 21.1 mod/min | ETA ~24m
+[282/796] OK  Lib.DiscreteSeries.CuspKernel.BesselSchurBound (8.8s) | 21.0 mod/min | ETA ~24m
+[283/796] OK  Lib.Weil.Unramified.SphericalHecke (180.6s) | 21.1 mod/min | ETA ~24m
+[284/796] OK  Lib.Shimura.Uniformisation.PeriodLattice (4.6s) | 21.0 mod/min | ETA ~24m
+[285/796] OK  Lib.Weil.Periods.DegreeAndUnipotent (5.3s) | 21.0 mod/min | ETA ~24m
+[286/796] OK  Lib.PadicComparison.HodgeTate.GenericFibreTests (26.9s) | 21.0 mod/min | ETA ~24m
+[287/796] OK  Lib.Adelic.Reduction.FirstMinimum (12.4s) | 21.1 mod/min | ETA ~24m
+[288/796] OK  Lib.PadicComparison.Crystalline.PeriodLifting (37.8s) | 21.0 mod/min | ETA ~24m
+[289/796] OK  Lib.Adelic.Reduction.Defs (28.3s) | 21.0 mod/min | ETA ~24m
+[290/796] OK  Lib.CM.Sigma.PadicSeriesDefs (13.0s) | 21.0 mod/min | ETA ~24m
+[291/796] OK  Lib.ClassField.Global.AlbertBrauerHasseNoether (15.5s) | 21.0 mod/min | ETA ~24m
+[292/796] OK  Lib.GLn.Branching.BranchingVector (10.2s) | 21.1 mod/min | ETA ~24m
+[293/796] OK  Lib.DiscreteSeries.Bessel.RealMeasures (38.7s) | 21.1 mod/min | ETA ~24m
+[294/796] OK  Lib.General.Geometry.ProperAtlas (5.6s) | 21.0 mod/min | ETA ~24m
+[295/796] OK  Lib.Weil.Construction.FiniteMultiplier (12.0s) | 21.0 mod/min | ETA ~24m
+[296/796] OK  Lib.General.NumberTheory.Valuation (3.3s) | 21.1 mod/min | ETA ~24m
+[297/796] OK  Lib.Cohomology.ProperBaseChange.FieldExtension (11.4s) | 21.1 mod/min | ETA ~24m
+[298/796] OK  Lib.Weil.MixedModel.AdelicSum (12.6s) | 21.2 mod/min | ETA ~23m
+[299/796] OK  Lib.Cohomology.ProjectiveLine.LineChernClass (21.6s) | 21.2 mod/min | ETA ~23m
+[300/796] OK  New.Selmer.BlocksAndCocycles (8.2s) | 21.2 mod/min | ETA ~23m
+[301/796] OK  Lib.PadicHodge.WachKisin.ChartScalars (11.9s) | 21.1 mod/min | ETA ~23m
+[302/796] OK  Lib.PadicHodge.Crystalline.HodgeTateFrame (12.2s) | 21.2 mod/min | ETA ~23m
+[303/796] OK  Lib.LocalGL.Green.LabelDegree (12.2s) | 21.2 mod/min | ETA ~23m
+[304/796] OK  Lib.Shimura.ThetaNormality.NormalGeneration (42.4s) | 21.2 mod/min | ETA ~23m
+[305/796] OK  Lib.Shimura.AbelianScheme.Specialisation (4.8s) | 21.3 mod/min | ETA ~23m
+[306/796] OK  Lib.General.Geometry.SmoothnessCriterion (15.3s) | 21.2 mod/min | ETA ~23m
+[307/796] OK  Lib.DiscreteSeries.Theta.HoweArgument (19.7s) | 21.2 mod/min | ETA ~23m
+[308/796] OK  Lib.General.Algebra.LatticeComplement (12.8s) | 21.3 mod/min | ETA ~23m
+[309/796] OK  Lib.DiscreteSeries.Bessel.BesselNormInvariance (2.4s) | 21.3 mod/min | ETA ~23m
+[310/796] OK  New.Filling.BesselSystem (2.9s) | 21.4 mod/min | ETA ~23m
+[311/796] OK  New.Exchange.BlockPartners (7.1s) | 21.4 mod/min | ETA ~23m
+[312/796] OK  Lib.Adelic.CuspForms.HeckePolyEval (2.3s) | 21.5 mod/min | ETA ~23m
+[313/796] OK  Lib.GaloisRep.Main.LocalEmbedding (2.8s) | 21.5 mod/min | ETA ~22m
+[314/796] OK  Lib.DiscreteSeries.FlenstedJensen.FlenstedJensenInvariance (22.0s) | 21.5 mod/min | ETA ~22m
+[315/796] OK  Lib.Shimura.HeckeTower.GroupRingOperators (7.2s) | 21.5 mod/min | ETA ~22m
+[316/796] OK  Lib.General.NumberTheory.FundamentalDomains (6.7s) | 21.6 mod/min | ETA ~22m
+[317/796] OK  Lib.DiscreteSeries.Holomorphic.HolomorphicExtension (21.7s) | 21.6 mod/min | ETA ~22m
+[318/796] OK  Lib.Weil.Fock.OscillatorPair (24.2s) | 21.6 mod/min | ETA ~22m
+[319/796] OK  Lib.PadicComparison.Descent.AlmostAcyclic (3.9s) | 21.6 mod/min | ETA ~22m
+[320/796] OK  Lib.General.Algebra.JetChainRule (4.1s) | 21.6 mod/min | ETA ~22m
+[321/796] OK  New.Seesaw.LatticeAndTorsionDefs (4.1s) | 21.7 mod/min | ETA ~22m
+[322/796] OK  Lib.Adelic.Transference.MassBasic (10.7s) | 21.7 mod/min | ETA ~22m
+[323/796] OK  Lib.Cohomology.Etale.EllAdicCohomology (12.4s) | 21.7 mod/min | ETA ~22m
+[324/796] OK  Lib.Weil.Periods.FiniteBesselGroup (19.4s) | 21.8 mod/min | ETA ~22m
+[325/796] OK  Lib.ClassField.Global.ArtinReciprocity (10.5s) | 21.7 mod/min | ETA ~22m
+[326/796] OK  Lib.Adelic.CuspForms.DeltaForms (12.4s) | 21.7 mod/min | ETA ~22m
+[327/796] OK  Lib.Cohomology.PointClass.HomogeneousCoords (15.7s) | 21.6 mod/min | ETA ~22m
+[328/796] OK  Lib.PadicComparison.HodgeTate.HodgeTatePairs (32.3s) | 21.6 mod/min | ETA ~22m
+[329/796] OK  Lib.General.Groups.ResidualIrreducibility (12.4s) | 21.7 mod/min | ETA ~22m
+[330/796] OK  Lib.GLn.Branching.Branching (22.1s) | 21.7 mod/min | ETA ~21m
+[331/796] OK  Lib.Adelic.Adeles.ExtensionByZero (4.1s) | 21.8 mod/min | ETA ~21m
+[332/796] OK  Lib.Cohomology.ProperBaseChange.PointwiseTests (8.6s) | 21.7 mod/min | ETA ~21m
+[333/796] OK  Lib.PadicComparison.Duality.MovingKernel (8.2s) | 21.7 mod/min | ETA ~21m
+[334/796] OK  Lib.PadicHodge.Limit.LimitDefs (2.3s) | 21.7 mod/min | ETA ~21m
+[335/796] OK  New.Selmer.RootsOfUnityPoints (22.2s) | 21.8 mod/min | ETA ~21m
+[336/796] OK  Lib.GaloisRep.HodgeTateCocharacter.HodgeTateCocharacter (4.4s) | 21.8 mod/min | ETA ~21m
+[337/796] OK  Lib.Weil.Construction.ThetaFunctional (19.2s) | 21.8 mod/min | ETA ~21m
+[338/796] OK  Lib.PadicHodge.WachKisin.PeriodMatrixBasis (18.2s) | 21.8 mod/min | ETA ~21m
+[339/796] OK  Lib.SiegelWeil.Mass.TorusMajorant (10.9s) | 21.8 mod/min | ETA ~21m
+[340/796] OK  New.RealPlace.FrameNorm (10.7s) | 21.7 mod/min | ETA ~21m
+[341/796] OK  Lib.Shimura.ThetaGroup.ThetaStructure (18.3s) | 21.7 mod/min | ETA ~21m
+[342/796] OK  New.Exchange.PartnersMatch (9.4s) | 21.7 mod/min | ETA ~21m
+[343/796] OK  Lib.DiscreteSeries.FlenstedJensen.PsiSmooth (3.0s) | 21.8 mod/min | ETA ~21m
+[344/796] OK  Lib.CM.Genus.QuadraticZeta (7.8s) | 21.8 mod/min | ETA ~21m
+[345/796] OK  Lib.LocalGL.Shintani.LabelCharacters (26.6s) | 21.8 mod/min | ETA ~21m
+[346/796] OK  Lib.DiscreteSeries.FlenstedJensen.PsiBasic (5.2s) | 21.8 mod/min | ETA ~21m
+[347/796] OK  Lib.Shimura.TraceFormula.TraceFormula (8.3s) | 21.8 mod/min | ETA ~21m
+[348/796] OK  Lib.General.Geometry.ChartedSchemes (2.0s) | 21.9 mod/min | ETA ~20m
+[349/796] OK  New.Weil.FockCoeffDecay (6.9s) | 21.9 mod/min | ETA ~20m
+[350/796] OK  Lib.DiscreteSeries.Theta.JointHarmonicExists (13.5s) | 21.9 mod/min | ETA ~20m
+[351/796] OK  Lib.General.Algebra.DepthBounds (5.0s) | 21.9 mod/min | ETA ~20m
+[352/796] OK  Lib.Weil.Periods.DegreeOfT (10.6s) | 21.8 mod/min | ETA ~20m
+[353/796] OK  New.Filling.Setup (17.4s) | 21.7 mod/min | ETA ~20m
+[354/796] OK  Lib.ClassField.Global.NormTheorems (5.0s) | 21.8 mod/min | ETA ~20m
+[355/796] OK  Lib.CM.LocalHeight.IntegralParameter (25.0s) | 21.8 mod/min | ETA ~20m
+[356/796] OK  New.Rows.SemiInvariantNorm (2.7s) | 21.8 mod/min | ETA ~20m
+[357/796] OK  Lib.GLn.SchurModule.WeightRepBasic (3.6s) | 21.9 mod/min | ETA ~20m
+[358/796] OK  Lib.PadicComparison.Primitive.TiltedTheory (12.5s) | 21.7 mod/min | ETA ~20m
+[359/796] OK  Lib.Cohomology.ProjectiveLine.PerfectLine (15.3s) | 21.7 mod/min | ETA ~20m
+[360/796] OK  Lib.GLn.SchurModule.SchurContinuous (2.1s) | 21.7 mod/min | ETA ~20m
+[361/796] OK  Lib.GLn.Dual.MixedCartan (7.2s) | 21.7 mod/min | ETA ~20m
+[362/796] OK  New.RealPlace.LocalTheorem (68.2s) | 21.7 mod/min | ETA ~20m
+[363/796] OK  Lib.PadicComparison.HodgeTate.HodgeTateMap (28.7s) | 21.6 mod/min | ETA ~20m
+[364/796] OK  Lib.Cohomology.Kunneth.LerayHirschBasis (15.4s) | 21.6 mod/min | ETA ~20m
+[365/796] OK  Lib.PadicHodge.Crystalline.Jumps (15.3s) | 21.6 mod/min | ETA ~20m
+[366/796] OK  Lib.DiscreteSeries.Bruhat.ComplexPlace (124.3s) | 21.6 mod/min | ETA ~20m
+[367/796] OK  Lib.Weil.Construction.PairDefs (10.5s) | 21.6 mod/min | ETA ~20m
+[368/796] OK  Lib.PadicComparison.Duality.IntegrationOverLine (18.8s) | 21.7 mod/min | ETA ~20m
+[369/796] OK  Lib.Weil.MixedModel.HyperbolicSpace (7.9s) | 21.7 mod/min | ETA ~20m
+[370/796] OK  Lib.PadicHodge.WachKisin.KummerChartExists (13.7s) | 21.6 mod/min | ETA ~20m
+[371/796] OK  New.RealPlace.GramSectionBounds (11.4s) | 21.6 mod/min | ETA ~20m
+[372/796] OK  Lib.General.Geometry.SerreSaturation (11.9s) | 21.7 mod/min | ETA ~20m
+[373/796] OK  Lib.Adelic.Adeles.FinitePlaceDensity (16.4s) | 21.7 mod/min | ETA ~20m
+[374/796] OK  Lib.PadicHodge.WachKisin.PeriodMatrixFrame (20.0s) | 21.7 mod/min | ETA ~19m
+[375/796] OK  New.Heights.Heights (4.6s) | 21.7 mod/min | ETA ~19m
+[376/796] OK  Lib.Adelic.CuspForms.Definite (84.3s) | 21.7 mod/min | ETA ~19m
+[377/796] OK  New.Exchange.StableSpaces (15.1s) | 21.7 mod/min | ETA ~19m
+[378/796] OK  Lib.General.LinearAlgebra.BlockDiagonalDet (4.1s) | 21.7 mod/min | ETA ~19m
+[379/796] OK  Lib.DiscreteSeries.FlenstedJensen.CasimirOnPsi (17.2s) | 21.7 mod/min | ETA ~19m
+[380/796] OK  Lib.Shimura.IntegralModel.NeatLevel (7.8s) | 21.7 mod/min | ETA ~19m
+[381/796] OK  Lib.General.Groups.IndexOfProduct (2.3s) | 21.7 mod/min | ETA ~19m
+[382/796] OK  Lib.Shimura.Uniformisation.UniformisationExists (27.4s) | 21.7 mod/min | ETA ~19m
+[383/796] OK  Lib.LocalGL.Green.LabelIdempotents (21.1s) | 21.7 mod/min | ETA ~19m
+[384/796] OK  Lib.DiscreteSeries.FlenstedJensen.KTypeProjection (18.9s) | 21.8 mod/min | ETA ~19m
+[385/796] OK  Lib.Cohomology.Hodge.DepthVanishing (18.0s) | 21.8 mod/min | ETA ~19m
+[386/796] OK  New.Seesaw.EqualLinesOrbit (14.7s) | 21.7 mod/min | ETA ~19m
+[387/796] OK  New.Filling.LevelBridge (13.2s) | 21.7 mod/min | ETA ~19m
+[388/796] OK  Lib.ClassField.Chebotarev.FrobeniusFilter (12.5s) | 21.8 mod/min | ETA ~19m
+[389/796] OK  Lib.PadicComparison.Crystalline.CrystallineEtale (22.0s) | 21.8 mod/min | ETA ~19m
+[390/796] OK  Lib.CM.LocalHeight.IsogenyIntegrality (10.2s) | 21.8 mod/min | ETA ~19m
+[391/796] OK  Lib.PadicHodge.BlochKato.CocycleContinuity (8.6s) | 21.8 mod/min | ETA ~19m
+[392/796] OK  Lib.DiscreteSeries.Bruhat.ComplexFloorMeasure (9.5s) | 21.7 mod/min | ETA ~19m
+[393/796] OK  Lib.ClassField.HeckeCharacter.SplittingCharOnU1 (4.5s) | 21.8 mod/min | ETA ~19m
+[394/796] OK  Lib.General.LinearAlgebra.BlockMatrices (3.4s) | 21.8 mod/min | ETA ~18m
+[395/796] OK  Lib.PadicComparison.HodgeTate.GaloisTwist (21.0s) | 21.7 mod/min | ETA ~18m
+[396/796] OK  Lib.Weil.Construction.DataProduct (10.2s) | 21.7 mod/min | ETA ~18m
+[397/796] OK  Lib.PadicComparison.Primitive.PrimitivePeriods (32.5s) | 21.6 mod/min | ETA ~18m
+[398/796] OK  Lib.ClassField.Global.CMNorms (49.0s) | 21.6 mod/min | ETA ~18m
+[399/796] OK  Lib.Weil.Construction.Projections (27.9s) | 21.5 mod/min | ETA ~18m
+[400/796] OK  Lib.Adelic.CuspForms.ClassReps (44.9s) | 21.6 mod/min | ETA ~18m
+[401/796] OK  Lib.DiscreteSeries.FlenstedJensen.PsiDecay (7.9s) | 21.5 mod/min | ETA ~18m
+[402/796] OK  Lib.PadicHodge.WachKisin.KummerChart (29.6s) | 21.5 mod/min | ETA ~18m
+[403/796] OK  New.RealPlace.GramSection (22.3s) | 21.5 mod/min | ETA ~18m
+[404/796] OK  Lib.GaloisRep.Main.HeckeOperatorOfFunction (4.3s) | 21.5 mod/min | ETA ~18m
+[405/796] OK  Lib.General.Groups.CentralConvolution (3.7s) | 21.5 mod/min | ETA ~18m
+[406/796] OK  Lib.Cohomology.ProjectiveLine.NormalizationPullback (44.7s) | 21.5 mod/min | ETA ~18m
+[407/796] OK  New.Heights.OneDeterminant (27.5s) | 21.4 mod/min | ETA ~18m
+[408/796] OK  New.Filling.StandardLevel (34.4s) | 21.5 mod/min | ETA ~18m
+[409/796] OK  Lib.Shimura.ThetaModuli.FlatClosure (22.4s) | 21.4 mod/min | ETA ~18m
+[410/796] OK  New.Filling.CrudeBoundDefs (7.4s) | 21.4 mod/min | ETA ~18m
+[411/796] OK  Lib.Cohomology.Hodge.Kunneth (21.0s) | 21.3 mod/min | ETA ~18m
+[412/796] OK  Lib.Shimura.AbelianScheme.ThetaFamily (39.1s) | 21.3 mod/min | ETA ~18m
+[413/796] OK  Lib.ClassField.Global.Avatars (21.6s) | 21.3 mod/min | ETA ~18m
+[414/796] OK  Lib.General.Algebra.BlockFittingBound (4.3s) | 21.3 mod/min | ETA ~18m
+[415/796] OK  Lib.PadicComparison.ToricTower.CrystallineLines (20.3s) | 21.4 mod/min | ETA ~18m
+[416/796] OK  Lib.ClassField.HeckeL.AutCharLFunction (4.4s) | 21.4 mod/min | ETA ~18m
+[417/796] OK  Lib.CM.KroneckerLimit.LogTheta (20.0s) | 21.4 mod/min | ETA ~18m
+[418/796] OK  New.Rows.PartnerCut (4.2s) | 21.4 mod/min | ETA ~18m
+[419/796] OK  Lib.Adelic.Landherr.SumOfTwoSquares (9.2s) | 21.4 mod/min | ETA ~18m
+[420/796] OK  Lib.GLn.Dual.ClassSum (17.2s) | 21.3 mod/min | ETA ~18m
+[421/796] OK  Lib.ClassField.HeckeCharacter.SplittingCharExists (15.1s) | 21.3 mod/min | ETA ~18m
+[422/796] OK  Lib.Weil.Fock.RealData (3.4s) | 21.3 mod/min | ETA ~18m
+[423/796] OK  Lib.PadicComparison.HodgeTate.GaloisWeight (22.3s) | 21.3 mod/min | ETA ~17m
+[424/796] OK  Lib.Weil.MixedModel.Names (13.6s) | 21.2 mod/min | ETA ~18m
+[425/796] OK  Lib.CM.MainTheorem.ConjugateCurve (47.8s) | 21.2 mod/min | ETA ~18m
+[426/796] OK  Lib.DiscreteSeries.CuspKernel.SchurOrthogonality (17.7s) | 21.2 mod/min | ETA ~17m
+[427/796] OK  Lib.PadicHodge.Crystalline.RegularityFrobenius (16.0s) | 21.3 mod/min | ETA ~17m
+[428/796] OK  Lib.PadicHodge.WachKisin.DeRhamValues (6.2s) | 21.3 mod/min | ETA ~17m
+[429/796] OK  Lib.LocalGL.TraceFormula.ChangingSigns (28.7s) | 21.3 mod/min | ETA ~17m
+[430/796] OK  Lib.LocalGL.Iwahori.IwahoriInjective (14.6s) | 21.2 mod/min | ETA ~17m
+[431/796] OK  Lib.Cohomology.SmoothBaseChange.SmoothBaseChange (17.1s) | 21.2 mod/min | ETA ~17m
+[432/796] OK  Lib.LocalGL.Shintani.ShintaniLifting (98.1s) | 21.1 mod/min | ETA ~17m
+[433/796] OK  Lib.PadicComparison.CrystallineFrobenius.DenseRelation (22.6s) | 21.1 mod/min | ETA ~17m
+[434/796] OK  New.Filling.LatticeChart (11.3s) | 21.1 mod/min | ETA ~17m
+[435/796] OK  New.Filling.StableCells (9.8s) | 21.1 mod/min | ETA ~17m
+[436/796] OK  New.Filling.TopFloor (18.6s) | 21.1 mod/min | ETA ~17m
+[437/796] OK  Lib.Shimura.GoodReduction.HermitianAction (6.5s) | 21.1 mod/min | ETA ~17m
+[438/796] OK  New.RealPlace.CellNeighbourhood (41.9s) | 21.1 mod/min | ETA ~17m
+[439/796] OK  Lib.Cohomology.Hodge.GrothendieckSymbol (21.4s) | 21.1 mod/min | ETA ~17m
+[440/796] OK  Lib.Shimura.Uniformisation.ThetaCoords (10.1s) | 21.1 mod/min | ETA ~17m
+[441/796] OK  Lib.Shimura.Uniformisation.RiemannFormAdelic (16.4s) | 21.1 mod/min | ETA ~17m
+[442/796] OK  New.Trace.BadShare (49.3s) | 21.1 mod/min | ETA ~17m
+[443/796] OK  Lib.ClassField.Places.Conjugation (6.2s) | 21.2 mod/min | ETA ~17m
+[444/796] OK  Lib.Weil.Unramified.UniformiserScalar (2.2s) | 21.2 mod/min | ETA ~17m
+[445/796] OK  Lib.Shimura.Uniformisation.AppellHumbert (20.0s) | 21.2 mod/min | ETA ~17m
+[446/796] OK  Lib.ClassField.GreenbergWiles.SelmerBasic (11.8s) | 21.3 mod/min | ETA ~16m
+[447/796] OK  New.Data.WeilDataOfE (9.5s) | 21.2 mod/min | ETA ~16m
+[448/796] OK  Lib.CM.LocalHeight.EulerAdditionFormula (11.0s) | 21.2 mod/min | ETA ~16m
+[449/796] OK  Lib.Weil.Fock.EntireTheta (12.7s) | 21.2 mod/min | ETA ~16m
+[450/796] OK  Lib.Adelic.Landherr.Landherr (20.8s) | 21.1 mod/min | ETA ~16m
+[451/796] OK  Lib.Weil.MixedModel.NameModulus (12.4s) | 21.2 mod/min | ETA ~16m
+[452/796] OK  Lib.CM.FormalGroup.FormalHeight (21.1s) | 21.1 mod/min | ETA ~16m
+[453/796] OK  Lib.Shimura.Transfer.MarkedPairs (5.1s) | 21.0 mod/min | ETA ~16m
+[454/796] OK  New.Selmer.RibetFirstOrder (43.6s) | 21.1 mod/min | ETA ~16m
+[455/796] OK  Lib.PadicHodge.WachKisin.CrystallinePeriodMatrix (17.2s) | 21.1 mod/min | ETA ~16m
+[456/796] OK  Lib.DiscreteSeries.Rigidity.KernelFixes (29.7s) | 20.9 mod/min | ETA ~16m
+[457/796] OK  Lib.PadicComparison.Crystalline.CrystallineClasses (57.9s) | 20.9 mod/min | ETA ~16m
+[458/796] OK  Lib.DiscreteSeries.FlenstedJensen.TailBounds (43.1s) | 20.9 mod/min | ETA ~16m
+[459/796] OK  Lib.GaloisRep.LocalGlobal.ParahoricTypeLabel (8.8s) | 20.9 mod/min | ETA ~16m
+[460/796] OK  Lib.PadicComparison.Primitive.PrimitiveComparison (19.5s) | 21.0 mod/min | ETA ~16m
+[461/796] OK  New.Filling.GramLiouville (4.8s) | 21.0 mod/min | ETA ~16m
+[462/796] OK  Lib.LocalGL.Iwahori.HeckeCounts (27.2s) | 21.0 mod/min | ETA ~16m
+[463/796] OK  New.RealPlace.BesselOrthonormal (4.5s) | 21.0 mod/min | ETA ~16m
+[464/796] OK  New.Seesaw.StandardLatticeLevel (15.3s) | 21.0 mod/min | ETA ~16m
+[465/796] OK  Lib.Shimura.GoodReduction.GaussUnfolding (13.7s) | 21.0 mod/min | ETA ~16m
+[466/796] OK  Lib.Cyclotomic.Kolyvagin.Components (3.1s) | 21.0 mod/min | ETA ~16m
+[467/796] OK  Lib.Cohomology.Hodge.PointClass (17.4s) | 21.0 mod/min | ETA ~16m
+[468/796] OK  Lib.Shimura.HeckeTower.WildType (15.7s) | 21.0 mod/min | ETA ~16m
+[469/796] OK  Lib.General.Algebra.JetRename (2.8s) | 21.0 mod/min | ETA ~16m
+[470/796] OK  Lib.Shimura.ThetaGroup.ComplexComparison (18.7s) | 21.1 mod/min | ETA ~15m
+[471/796] OK  Lib.Shimura.ThetaModuli.ThetaTorus (10.7s) | 21.1 mod/min | ETA ~15m
+[472/796] OK  Lib.LocalGL.Iwahori.SortedExponents (46.2s) | 21.1 mod/min | ETA ~15m
+[473/796] OK  Lib.ClassField.GreenbergWiles.EquivariantUnits (8.7s) | 21.2 mod/min | ETA ~15m
+[474/796] OK  Lib.Weil.Construction.FinitePart (5.5s) | 21.2 mod/min | ETA ~15m
+[475/796] OK  Lib.GaloisRep.BaseChange.UnitaryRoots (12.3s) | 21.1 mod/min | ETA ~15m
+[476/796] OK  Lib.Shimura.TraceFormula.DefiniteTrace (16.4s) | 21.1 mod/min | ETA ~15m
+[477/796] OK  Lib.General.LinearAlgebra.FramedCoefficient (10.3s) | 21.0 mod/min | ETA ~15m
+[478/796] OK  Lib.Adelic.CuspForms.RealConvolution (20.0s) | 21.1 mod/min | ETA ~15m
+[479/796] OK  Lib.DiscreteSeries.Theta.LocalThetaCorrespondence (21.9s) | 21.1 mod/min | ETA ~15m
+[480/796] OK  New.Filling.NearTerms (18.2s) | 20.9 mod/min | ETA ~15m
+[481/796] OK  Lib.GaloisRep.BaseChange.ParahoricColumns (19.5s) | 20.9 mod/min | ETA ~15m
+[482/796] OK  New.Curve.FormalParameter (45.0s) | 20.9 mod/min | ETA ~15m
+[483/796] OK  Lib.ClassField.Places.LocalBasics (2.9s) | 20.9 mod/min | ETA ~15m
+[484/796] OK  Lib.Shimura.GoodReduction.PeakContraction (12.1s) | 20.8 mod/min | ETA ~15m
+[485/796] OK  Lib.Cohomology.Hodge.DiagonalClass (9.4s) | 20.8 mod/min | ETA ~15m
+[486/796] OK  New.RealPlace.SobolevCell (24.3s) | 20.8 mod/min | ETA ~15m
+[487/796] OK  Lib.PadicComparison.CrystallineFrobenius.CrystallineCohomology (50.9s) | 20.7 mod/min | ETA ~15m
+[488/796] OK  Lib.Shimura.TraceFormula.MarkedEqDefinite (22.6s) | 20.6 mod/min | ETA ~15m
+[489/796] OK  Lib.DiscreteSeries.Holomorphic.HolomorphicMinor (67.8s) | 20.6 mod/min | ETA ~15m
+[490/796] OK  Lib.PadicHodge.Comparison.CrystallineLimit (84.6s) | 20.6 mod/min | ETA ~15m
+[491/796] OK  Lib.Shimura.CongruenceRelation.KernelReduction (23.7s) | 20.6 mod/min | ETA ~15m
+[492/796] OK  Lib.Cohomology.PointClass.LinePointClass (32.4s) | 20.7 mod/min | ETA ~15m
+[493/796] OK  Lib.LocalGL.Iwahori.ExponentOfLabel (13.5s) | 20.6 mod/min | ETA ~15m
+[494/796] OK  Lib.ClassField.GreenbergWiles.SplitPrimeReciprocity (13.3s) | 20.6 mod/min | ETA ~15m
+[495/796] OK  Lib.Shimura.Extension.ArcExtension (28.9s) | 20.6 mod/min | ETA ~15m
+[FAIL] Lib.Adelic.CuspForms.SmoothFormPairing (rc=1, 1.0s):
+/home/<user>/mod24_grh_lean/grh-lean/grh-compact/src/Lib/Adelic/CuspForms/SmoothFormPairing.lean:1:0: error: import Lib.Adelic.CuspForms.RealConvolution failed, environment already contains 'instModuleRat_lib' from Lib.General.Groups.CompactMean
+[496/796] OK  Lib.Weil.MixedModel.NameWeilAction (15.3s) | 20.6 mod/min | ETA ~15m
+[497/796] OK  Lib.GaloisRep.BaseChange.WeilDataExtension (20.0s) | 20.6 mod/min | ETA ~15m
+[498/796] OK  Lib.GLn.SchurModule.SchurOrthogonality (8.5s) | 20.6 mod/min | ETA ~14m
+[FAIL] New.Filling.GlobalSieve (rc=1, 1.6s):
+/home/<user>/mod24_grh_lean/grh-lean/grh-compact/src/New/Filling/GlobalSieve.lean:1:0: error: import Lib.Adelic.CuspForms.RealConvolution failed, environment already contains 'instModuleRat_lib' from Lib.General.Groups.CompactMean
+[499/796] OK  New.DiscreteSeries.MinorExpansion (22.4s) | 20.5 mod/min | ETA ~14m
+[500/796] OK  Lib.LocalGL.Iwahori.HeckeOnLineStabiliser (11.9s) | 20.5 mod/min | ETA ~14m
+[501/796] OK  New.Curve.KatzDivisibility (14.1s) | 20.5 mod/min | ETA ~14m
+[502/796] OK  Lib.Cyclotomic.Stickelberger.GaussSums (11.7s) | 20.5 mod/min | ETA ~14m
+[503/796] OK  Lib.Adelic.CuspForms.Petersson (39.9s) | 20.4 mod/min | ETA ~14m
+[504/796] OK  Lib.Cohomology.Hodge.FixedPointFormula (18.8s) | 20.4 mod/min | ETA ~14m
+[505/796] OK  New.RealPlace.ComplexGauge (23.8s) | 20.4 mod/min | ETA ~14m
+[506/796] OK  Lib.DiscreteSeries.Holomorphic.HolomorphicChamber (10.1s) | 20.4 mod/min | ETA ~14m
+[507/796] OK  Lib.PadicComparison.HodgeTate.HodgeTateVectors (14.0s) | 20.4 mod/min | ETA ~14m
+[508/796] OK  New.Filling.BoxPartition (52.3s) | 20.4 mod/min | ETA ~14m
+[509/796] OK  Lib.PadicHodge.Limit.HodgeTateProjectors (16.0s) | 20.3 mod/min | ETA ~14m
+[510/796] OK  Lib.Weil.Construction.ConjugateJetDefs (2.8s) | 20.3 mod/min | ETA ~14m
+[511/796] OK  Lib.Shimura.Deformation.DrinfeldLifting (19.6s) | 20.3 mod/min | ETA ~14m
+[512/796] OK  Lib.ClassField.GreenbergWiles.ProjectiveCount (25.9s) | 20.2 mod/min | ETA ~14m
+[513/796] OK  New.RealPlace.OpenCellBound (54.3s) | 20.2 mod/min | ETA ~14m
+[514/796] OK  New.DiscreteSeries.GaussianShape (11.5s) | 20.1 mod/min | ETA ~14m
+[515/796] OK  Lib.DiscreteSeries.Character.KTypeMultiplicity (24.6s) | 20.1 mod/min | ETA ~14m
+[FAIL] Lib.Adelic.CuspForms.WeightParameter (rc=1, 1.6s):
+/home/<user>/mod24_grh_lean/grh-lean/grh-compact/src/Lib/Adelic/CuspForms/WeightParameter.lean:1:0: error: import Lib.Adelic.CuspForms.RealConvolution failed, environment already contains 'instModuleRat_lib' from Lib.General.Groups.CompactMean
+[516/796] OK  New.Patching.OnePrime (10.7s) | 20.1 mod/min | ETA ~14m
+[517/796] OK  Lib.Weil.DualPair.Lift (7.5s) | 20.1 mod/min | ETA ~14m
+[518/796] OK  Lib.Cohomology.PointClass.PointClassProduct (7.7s) | 20.0 mod/min | ETA ~14m
+[519/796] OK  Lib.LocalGL.Tadic.ChainLemma (31.1s) | 20.0 mod/min | ETA ~14m
+[520/796] OK  New.Core.ClassCountBound (6.3s) | 20.0 mod/min | ETA ~14m
+[521/796] OK  New.RealPlace.ComplexShells (28.1s) | 19.9 mod/min | ETA ~14m
+[522/796] OK  Lib.PadicHodge.Herr.GaloisLattices (4.9s) | 19.8 mod/min | ETA ~14m
+[523/796] OK  Lib.Shimura.Eigenspace.EigenQuotient (91.5s) | 19.8 mod/min | ETA ~14m
+[524/796] OK  New.Filling.LinkPairing (28.9s) | 19.8 mod/min | ETA ~14m
+[525/796] OK  Lib.Shimura.ThetaNormality.RiemannRelation (171.1s) | 19.8 mod/min | ETA ~14m
+[526/796] OK  Lib.PadicHodge.Limit.LocalLimit (21.2s) | 19.7 mod/min | ETA ~14m
+[527/796] OK  New.Filling.UnipotentCovolume (44.4s) | 19.7 mod/min | ETA ~14m
+[528/796] OK  Lib.ClassField.GreenbergWiles.GreenbergWilesBound (16.1s) | 19.7 mod/min | ETA ~14m
+[529/796] OK  Lib.General.Geometry.Lefschetz (23.5s) | 19.7 mod/min | ETA ~14m
+[530/796] OK  New.DiscreteSeries.TwoFactorSetup (12.5s) | 19.7 mod/min | ETA ~13m
+[531/796] OK  Lib.DiscreteSeries.Character.SectorBound (16.2s) | 19.7 mod/min | ETA ~13m
+[532/796] OK  Lib.Cohomology.PointClass.ProjectivePointClass (19.1s) | 19.6 mod/min | ETA ~13m
+[533/796] OK  Lib.Weil.Construction.FockThetaFunctions (44.4s) | 19.7 mod/min | ETA ~13m
+[534/796] OK  Lib.PadicHodge.WachGamma.KisinModuleDefs (18.6s) | 19.6 mod/min | ETA ~13m
+[535/796] OK  Lib.PadicHodge.Crystalline.GoodCriterion (5.1s) | 19.7 mod/min | ETA ~13m
+[536/796] OK  New.RealPlace.BandLimits (23.2s) | 19.7 mod/min | ETA ~13m
+[537/796] OK  New.RealPlace.VolumeKernel (21.1s) | 19.7 mod/min | ETA ~13m
+[538/796] OK  Lib.Weil.MixedModel.ZeroTerm (138.6s) | 19.6 mod/min | ETA ~13m
+[539/796] OK  New.DiscreteSeries.BesselExistence (25.7s) | 19.5 mod/min | ETA ~13m
+[540/796] OK  Lib.DiscreteSeries.Character.FormalDegree (21.1s) | 19.5 mod/min | ETA ~13m
+[541/796] OK  New.Curve.PeriodDefs (3.7s) | 19.5 mod/min | ETA ~13m
+[542/796] OK  Lib.Shimura.Uniformisation.ModelAlongArc (38.0s) | 19.6 mod/min | ETA ~13m
+[543/796] OK  Lib.ClassField.GreenbergWiles.SelmerRelations (36.9s) | 19.5 mod/min | ETA ~13m
+[544/796] OK  Lib.Weil.MixedModel.MixedModelIntegrable (4.8s) | 19.5 mod/min | ETA ~13m
+[545/796] OK  Lib.PadicHodge.WachGamma.Letters (15.0s) | 19.5 mod/min | ETA ~13m
+[546/796] OK  New.Filling.AmplitudeSums (47.2s) | 19.5 mod/min | ETA ~13m
+[547/796] OK  Lib.PadicHodge.Characters.UnramifiedPeriods (17.2s) | 19.5 mod/min | ETA ~13m
+[548/796] OK  Lib.Cohomology.PointClass.GaloisRep (38.0s) | 19.5 mod/min | ETA ~13m
+[549/796] OK  Lib.PadicHodge.Crystalline.PairingDefs (23.8s) | 19.6 mod/min | ETA ~13m
+[550/796] OK  New.Curve.TightFrameExists (15.3s) | 19.5 mod/min | ETA ~13m
+[551/796] OK  Lib.ClassField.GreenbergWiles.SelmerMembership (3.3s) | 19.5 mod/min | ETA ~13m
+[552/796] OK  New.RealPlace.BesselCut (29.5s) | 19.5 mod/min | ETA ~13m
+[553/796] OK  Lib.Shimura.ThetaModuli.FamilyFromPoints (25.6s) | 19.4 mod/min | ETA ~12m
+[554/796] OK  New.Curve.ThetaProducts (32.0s) | 19.5 mod/min | ETA ~12m
+[555/796] OK  Lib.Weil.MixedModel.ZeroTermLaw (15.5s) | 19.5 mod/min | ETA ~12m
+[556/796] OK  Lib.PadicHodge.Characters.LocalCharacters (6.4s) | 19.5 mod/min | ETA ~12m
+[557/796] OK  Lib.Shimura.Uniformisation.LiftedIsogenies (35.4s) | 19.4 mod/min | ETA ~12m
+[558/796] OK  Lib.PadicHodge.WachKisin.FrameTheorem (18.5s) | 19.5 mod/min | ETA ~12m
+[559/796] OK  Lib.ClassField.GaloisCohomology.TameCocycles (4.9s) | 19.5 mod/min | ETA ~12m
+[560/796] OK  Lib.Weil.MixedModel.HyperbolicSplitting (2.1s) | 19.5 mod/min | ETA ~12m
+[561/796] OK  Lib.PadicHodge.BlochKato.BlochKato (14.8s) | 19.5 mod/min | ETA ~12m
+[562/796] OK  New.Curve.FrameSections (14.0s) | 19.5 mod/min | ETA ~12m
+[563/796] OK  Lib.Shimura.GoodReduction.ArcReduction (11.8s) | 19.5 mod/min | ETA ~12m
+[564/796] OK  Lib.PadicHodge.WachGamma.GaloisOnFrames (4.8s) | 19.5 mod/min | ETA ~12m
+[565/796] OK  Lib.Shimura.ThetaGroup.RigidFibres (22.1s) | 19.4 mod/min | ETA ~12m
+[566/796] OK  Lib.Shimura.Deformation.TangentBound (25.4s) | 19.4 mod/min | ETA ~12m
+[567/796] OK  Lib.GaloisRep.Division.MultiplicityFreeSum (26.8s) | 19.4 mod/min | ETA ~12m
+[568/796] OK  New.Filling.SchurTest (47.5s) | 19.4 mod/min | ETA ~12m
+[569/796] OK  Lib.Cyclotomic.Kolyvagin.ComponentBound (20.2s) | 19.4 mod/min | ETA ~12m
+[570/796] OK  Lib.Weil.MixedModel.AdaptedSplitting (8.9s) | 19.4 mod/min | ETA ~12m
+[571/796] OK  New.Curve.ConjugateGenerator (9.5s) | 19.4 mod/min | ETA ~12m
+[572/796] OK  New.Lift.ExponentLattices (8.0s) | 19.4 mod/min | ETA ~12m
+[573/796] OK  Lib.ClassField.LocalDuality.CrystallineDuality (16.1s) | 19.4 mod/min | ETA ~11m
+[FAIL] Lib.Adelic.CuspForms.CuspStep (rc=1, 1.0s):
+/home/<user>/mod24_grh_lean/grh-lean/grh-compact/src/Lib/Adelic/CuspForms/CuspStep.lean:1:0: error: import Lib.General.Groups.CompactMean failed, environment already contains 'instModuleRat_lib' from Lib.Adelic.CuspForms.RealConvolution
+[574/796] OK  Lib.Shimura.Uniformisation.BallModel (97.1s) | 19.4 mod/min | ETA ~11m
+[575/796] OK  New.Data.AdmissibleData (3.2s) | 19.4 mod/min | ETA ~11m
+[576/796] OK  Lib.Weil.DualPair.PairSplitting (18.8s) | 19.3 mod/min | ETA ~11m
+[577/796] OK  New.Filling.ThinClasses (23.2s) | 19.3 mod/min | ETA ~11m
+[578/796] OK  New.Selmer.Corepresentable (39.6s) | 19.4 mod/min | ETA ~11m
+[579/796] OK  New.Lift.HodgeExpansion (9.1s) | 19.4 mod/min | ETA ~11m
+[580/796] OK  New.Curve.LiveSum (4.0s) | 19.4 mod/min | ETA ~11m
+[581/796] OK  Lib.Cyclotomic.OddSha.OddShaBound (25.6s) | 19.4 mod/min | ETA ~11m
+[FAIL] Lib.Weil.DualPair.PairReal (rc=1, 1.1s):
+/home/<user>/mod24_grh_lean/grh-lean/grh-compact/src/Lib/Weil/DualPair/PairReal.lean:1:0: error: import Lib.Adelic.CuspForms.RealConvolution failed, environment already contains 'instModuleRat_lib' from Lib.General.Groups.CompactMean
+[582/796] OK  New.Seesaw.IntegralAway (3.8s) | 19.4 mod/min | ETA ~11m
+[583/796] OK  New.Data.Magnitudes (11.4s) | 19.4 mod/min | ETA ~11m
+[584/796] OK  Lib.Shimura.IntegralModel.UniversalPoints (15.7s) | 19.4 mod/min | ETA ~11m
+[585/796] OK  Lib.SiegelWeil.SingularForms.AdaptedHom (13.0s) | 19.4 mod/min | ETA ~11m
+[586/796] OK  New.Lift.CupProductBound (61.5s) | 19.4 mod/min | ETA ~11m
+[587/796] OK  New.Seesaw.AdmissibleComb (11.9s) | 19.4 mod/min | ETA ~11m
+[588/796] OK  New.Data.Weights (5.7s) | 19.4 mod/min | ETA ~11m
+[589/796] OK  New.Selmer.LinePointPowers (24.1s) | 19.4 mod/min | ETA ~11m
+[FAIL] Lib.ClassField.HeckeCharacter.LineParabolic (rc=1, 1.0s):
+/home/<user>/mod24_grh_lean/grh-lean/grh-compact/src/Lib/ClassField/HeckeCharacter/LineParabolic.lean:1:0: error: import Lib.Adelic.CuspForms.RealConvolution failed, environment already contains 'instModuleRat_lib' from Lib.General.Groups.CompactMean
+[590/796] OK  New.Curve.JetDivisibility (30.0s) | 19.3 mod/min | ETA ~11m
+[591/796] OK  New.Seesaw.MovedVacuumComb (3.2s) | 19.3 mod/min | ETA ~11m
+[592/796] OK  New.Lift.CokernelKillers (12.1s) | 19.3 mod/min | ETA ~11m
+[593/796] OK  Lib.Shimura.CongruenceRelation.CongruenceStep (27.9s) | 19.3 mod/min | ETA ~11m
+[594/796] OK  New.Seesaw.IndexTypes (10.0s) | 19.3 mod/min | ETA ~10m
+[595/796] OK  New.Selmer.DeterminantBound (9.0s) | 19.3 mod/min | ETA ~10m
+[596/796] OK  New.Curve.DepthPairs (26.8s) | 19.2 mod/min | ETA ~10m
+[597/796] OK  New.Selmer.TiltingLemma (27.7s) | 19.1 mod/min | ETA ~10m
+[598/796] OK  New.Exchange.LValueRatio (3.1s) | 19.1 mod/min | ETA ~10m
+[599/796] OK  New.Lift.LongGap (34.7s) | 19.0 mod/min | ETA ~10m
+[600/796] OK  New.Seesaw.FramesForY (10.3s) | 19.0 mod/min | ETA ~10m
+[601/796] OK  New.Selmer.ThickSpacing (10.2s) | 19.0 mod/min | ETA ~10m
+[602/796] OK  New.Data.DataExist (45.8s) | 18.9 mod/min | ETA ~10m
+[603/796] OK  New.Selmer.ReciprocityLaw (34.4s) | 18.8 mod/min | ETA ~10m
+[604/796] OK  Lib.Shimura.ThetaModuli.UniversalFamily (107.1s) | 18.8 mod/min | ETA ~10m
+[605/796] OK  New.Selmer.CrystallineRank (7.2s) | 18.8 mod/min | ETA ~10m
+[606/796] OK  New.Lift.SparseThickLetters (23.7s) | 18.8 mod/min | ETA ~10m
+[607/796] OK  New.Lift.FewLowJumps (35.5s) | 18.8 mod/min | ETA ~10m
+[608/796] OK  New.Selmer.TateTwistSteps (11.8s) | 18.8 mod/min | ETA ~10m
+[609/796] OK  New.Filling.BlockBound (148.1s) | 18.8 mod/min | ETA ~10m
+[610/796] OK  Lib.Shimura.IntegralModel.ModelExistence (21.0s) | 18.8 mod/min | ETA ~10m
+[611/796] OK  New.Lift.ExponentTheorems (17.4s) | 18.8 mod/min | ETA ~10m
+[612/796] OK  Lib.Weil.DualPair.PairSumNegation (158.0s) | 18.8 mod/min | ETA ~10m
+[613/796] OK  Lib.Weil.DualPair.Flip (13.2s) | 18.7 mod/min | ETA ~10m
+[614/796] OK  New.Selmer.CrystallineBound (17.8s) | 18.7 mod/min | ETA ~10m
+[615/796] OK  New.Filling.CrudeEnergy (28.0s) | 18.7 mod/min | ETA ~10m
+[616/796] OK  Lib.SiegelWeil.SingularForms.SingularForms (46.5s) | 18.5 mod/min | ETA ~10m
+[617/796] OK  Lib.SiegelWeil.StrongApproximation.EqualRankConstant (17.2s) | 18.4 mod/min | ETA ~10m
+[618/796] OK  New.Selmer.OnePlaceDefect (196.7s) | 17.1 mod/min | ETA ~10m
+[SUMMARY-1] built=618 | total_cached=618/796 | failed=6
+FAILED_MODS_STAGE1: Lib.Adelic.CuspForms.SmoothFormPairing, New.Filling.GlobalSieve, Lib.Adelic.CuspForms.WeightParameter, Lib.Adelic.CuspForms.CuspStep, Lib.Weil.DualPair.PairReal, Lib.ClassField.HeckeCharacter.LineParabolic

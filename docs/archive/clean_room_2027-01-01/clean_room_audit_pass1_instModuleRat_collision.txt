@@ -1,0 +1,20 @@
+# Stage 1 (grh-compact) summary: built=618, total_cached=618/796, failed=6
+
+=== FAIL: Lib.Adelic.CuspForms.SmoothFormPairing ===
+/home/<user>/mod24_grh_lean/grh-lean/grh-compact/src/Lib/Adelic/CuspForms/SmoothFormPairing.lean:1:0: error: import Lib.Adelic.CuspForms.RealConvolution failed, environment already contains 'instModuleRat_lib' from Lib.General.Groups.CompactMean
+
+=== FAIL: New.Filling.GlobalSieve ===
+/home/<user>/mod24_grh_lean/grh-lean/grh-compact/src/New/Filling/GlobalSieve.lean:1:0: error: import Lib.Adelic.CuspForms.RealConvolution failed, environment already contains 'instModuleRat_lib' from Lib.General.Groups.CompactMean
+
+=== FAIL: Lib.Adelic.CuspForms.WeightParameter ===
+/home/<user>/mod24_grh_lean/grh-lean/grh-compact/src/Lib/Adelic/CuspForms/WeightParameter.lean:1:0: error: import Lib.Adelic.CuspForms.RealConvolution failed, environment already contains 'instModuleRat_lib' from Lib.General.Groups.CompactMean
+
+=== FAIL: Lib.Adelic.CuspForms.CuspStep ===
+/home/<user>/mod24_grh_lean/grh-lean/grh-compact/src/Lib/Adelic/CuspForms/CuspStep.lean:1:0: error: import Lib.General.Groups.CompactMean failed, environment already contains 'instModuleRat_lib' from Lib.Adelic.CuspForms.RealConvolution
+
+=== FAIL: Lib.Weil.DualPair.PairReal ===
+/home/<user>/mod24_grh_lean/grh-lean/grh-compact/src/Lib/Weil/DualPair/PairReal.lean:1:0: error: import Lib.Adelic.CuspForms.RealConvolution failed, environment already contains 'instModuleRat_lib' from Lib.General.Groups.CompactMean
+
+=== FAIL: Lib.ClassField.HeckeCharacter.LineParabolic ===
+/home/<user>/mod24_grh_lean/grh-lean/grh-compact/src/Lib/ClassField/HeckeCharacter/LineParabolic.lean:1:0: error: import Lib.Adelic.CuspForms.RealConvolution failed, environment already contains 'instModuleRat_lib' from Lib.General.Groups.CompactMean
+

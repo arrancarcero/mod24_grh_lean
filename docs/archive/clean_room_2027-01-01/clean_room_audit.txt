@@ -1,0 +1,13 @@
+# Stage 1 (grh-compact) summary: built=181, total_cached=796/796, failed=0
+# Stage 2 (top-level mod24_grh_lean) summary: built=5, total_cached=5/5, failed=0
+# Stage 3 (axiom audit): passed=True
+
+# Axiom Audit Results
+[AUDIT-OK] PrintAxioms: 5 declaration(s) verified (standard axioms only, 0 sorry)
+[AUDIT-OK] PrintMod24CoreAxioms: 18 declaration(s) verified (standard axioms only, 0 sorry)
+[AUDIT-OK] PrintMod24UnconditionalAxioms: 3 declaration(s) verified (standard axioms only, 0 sorry)
+[AUDIT-OK] PrintAnalyticBridgeAxioms: 20 declaration(s) verified (standard axioms only, 0 sorry)
+[AUDIT-OK] PrintExplicitAndGapsAxioms: 12 declaration(s) verified (standard axioms only, 0 sorry)
+[AUDIT-OK] PrintPureMathAxioms: 8 declaration(s) verified (standard axioms only, 0 sorry)
+[AUDIT-OK] PrintMod24AndOddPerfectAxioms: 10 declaration(s) verified (standard axioms only, 0 sorry)
+[AUDIT-OK] PrintEulerGoldbachAxioms: 10 declaration(s) verified (standard axioms only, 0 sorry)
